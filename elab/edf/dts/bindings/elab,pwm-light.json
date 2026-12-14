@@ -1,0 +1,18 @@
+{
+  "compatible": "elab,pwm-light",
+  "description": "An eLab monochrome light backed by one PWM output",
+  "additionalProperties": false,
+  "properties": {
+    "compatible": { "type": "string", "required": true },
+    "label": { "type": "string" },
+    "pwm": { "type": "phandle-array", "required": true },
+    "power-domains": { "type": "phandle" },
+    "gpio": { "type": "phandle-array", "required": true },
+    "period-ns": { "type": "cells", "required": true },
+    "polarity": { "type": "string", "enum": ["normal", "inverted"] },
+    "output": { "type": "string", "enum": ["normal", "complementary"] },
+    "default-state": { "type": "string", "enum": ["off", "on"] },
+    "default-brightness": { "type": "cells" },
+    "status": { "type": "string", "enum": ["okay", "disabled"] }
+  }
+}

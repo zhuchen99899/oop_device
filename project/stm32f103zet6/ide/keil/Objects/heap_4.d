@@ -1,0 +1,13 @@
+.\objects\heap_4.o: ..\..\..\..\elab\3rd\FreeRTOS\portable\MemMang\heap_4.c
+.\objects\heap_4.o: D:\software\IDE\keil\ARM\ARMCC\Bin\..\include\stdlib.h
+.\objects\heap_4.o: ..\..\..\..\elab\3rd\FreeRTOS\portable\MemMang\../../include/FreeRTOS.h
+.\objects\heap_4.o: D:\software\IDE\keil\ARM\ARMCC\Bin\..\include\stddef.h
+.\objects\heap_4.o: D:\software\IDE\keil\ARM\ARMCC\Bin\..\include\stdint.h
+.\objects\heap_4.o: ..\..\usr\FreeRTOSConfig.h
+.\objects\heap_4.o: ..\..\..\..\elab\3rd\FreeRTOS\portable\MemMang\../../include/projdefs.h
+.\objects\heap_4.o: ..\..\..\..\elab\3rd\FreeRTOS\portable\MemMang\../../include/portable.h
+.\objects\heap_4.o: ..\..\..\..\elab\3rd\FreeRTOS\portable\MemMang\../../include/deprecated_definitions.h
+.\objects\heap_4.o: ..\..\..\..\elab\3rd\FreeRTOS\portable\RVDS\ARM_CM3\portmacro.h
+.\objects\heap_4.o: ..\..\..\..\elab\3rd\FreeRTOS\portable\MemMang\../../include/mpu_wrappers.h
+.\objects\heap_4.o: ..\..\..\..\elab\3rd\FreeRTOS\portable\MemMang\../../include/task.h
+.\objects\heap_4.o: ..\..\..\..\elab\3rd\FreeRTOS\portable\MemMang\../../include/list.h

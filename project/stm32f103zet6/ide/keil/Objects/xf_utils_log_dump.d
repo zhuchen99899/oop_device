@@ -1,0 +1,12 @@
+.\objects\xf_utils_log_dump.o: ..\..\..\..\elab\3rd\xfusion\xf_utils_log\xf_utils_log_dump.c
+.\objects\xf_utils_log_dump.o: ..\..\..\..\elab\3rd\xfusion\xf_utils_log\xf_utils_log_config.h
+.\objects\xf_utils_log_dump.o: ..\..\..\..\elab\3rd\xfusion\xf_utils_log\../../../common/elab_std.h
+.\objects\xf_utils_log_dump.o: D:\software\IDE\keil\ARM\ARMCC\Bin\..\include\stdint.h
+.\objects\xf_utils_log_dump.o: D:\software\IDE\keil\ARM\ARMCC\Bin\..\include\stddef.h
+.\objects\xf_utils_log_dump.o: D:\software\IDE\keil\ARM\ARMCC\Bin\..\include\stdlib.h
+.\objects\xf_utils_log_dump.o: D:\software\IDE\keil\ARM\ARMCC\Bin\..\include\string.h
+.\objects\xf_utils_log_dump.o: D:\software\IDE\keil\ARM\ARMCC\Bin\..\include\stdbool.h
+.\objects\xf_utils_log_dump.o: ..\..\..\..\elab\3rd\xfusion\xf_utils_log\../xf_common/xf_err.h
+.\objects\xf_utils_log_dump.o: ..\..\..\..\elab\3rd\xfusion\xf_utils_log\../xf_common/xf_def.h
+.\objects\xf_utils_log_dump.o: D:\software\IDE\keil\ARM\ARMCC\Bin\..\include\stdio.h
+.\objects\xf_utils_log_dump.o: ..\..\..\..\elab\3rd\xfusion\xf_utils_log\xf_utils_log.h

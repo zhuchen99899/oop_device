@@ -1,0 +1,20 @@
+CMakeFiles/Template.dir/bsp/sysmem.c.obj: \
+ D:\work\Bilibili\2.lesson\7.ELAB_NANO_Unity\project\stm32f103zet6\usr\bsp\sysmem.c \
+ d:\software\embedded_tools\qp\qp\qtools\gnu_arm-none-eabi\arm-none-eabi\include\errno.h \
+ d:\software\embedded_tools\qp\qp\qtools\gnu_arm-none-eabi\arm-none-eabi\include\sys\errno.h \
+ d:\software\embedded_tools\qp\qp\qtools\gnu_arm-none-eabi\arm-none-eabi\include\sys\reent.h \
+ d:\software\embedded_tools\qp\qp\qtools\gnu_arm-none-eabi\arm-none-eabi\include\_ansi.h \
+ d:\software\embedded_tools\qp\qp\qtools\gnu_arm-none-eabi\arm-none-eabi\include\newlib.h \
+ d:\software\embedded_tools\qp\qp\qtools\gnu_arm-none-eabi\arm-none-eabi\include\_newlib_version.h \
+ d:\software\embedded_tools\qp\qp\qtools\gnu_arm-none-eabi\arm-none-eabi\include\sys\config.h \
+ d:\software\embedded_tools\qp\qp\qtools\gnu_arm-none-eabi\arm-none-eabi\include\machine\ieeefp.h \
+ d:\software\embedded_tools\qp\qp\qtools\gnu_arm-none-eabi\arm-none-eabi\include\sys\features.h \
+ d:\software\embedded_tools\qp\qp\qtools\gnu_arm-none-eabi\lib\gcc\arm-none-eabi\10.3.1\include\stddef.h \
+ d:\software\embedded_tools\qp\qp\qtools\gnu_arm-none-eabi\arm-none-eabi\include\sys\_types.h \
+ d:\software\embedded_tools\qp\qp\qtools\gnu_arm-none-eabi\arm-none-eabi\include\machine\_types.h \
+ d:\software\embedded_tools\qp\qp\qtools\gnu_arm-none-eabi\arm-none-eabi\include\machine\_default_types.h \
+ d:\software\embedded_tools\qp\qp\qtools\gnu_arm-none-eabi\arm-none-eabi\include\sys\lock.h \
+ d:\software\embedded_tools\qp\qp\qtools\gnu_arm-none-eabi\lib\gcc\arm-none-eabi\10.3.1\include\stdint.h \
+ d:\software\embedded_tools\qp\qp\qtools\gnu_arm-none-eabi\arm-none-eabi\include\stdint.h \
+ d:\software\embedded_tools\qp\qp\qtools\gnu_arm-none-eabi\arm-none-eabi\include\sys\_intsup.h \
+ d:\software\embedded_tools\qp\qp\qtools\gnu_arm-none-eabi\arm-none-eabi\include\sys\_stdint.h

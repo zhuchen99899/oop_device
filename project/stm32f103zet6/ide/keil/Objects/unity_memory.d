@@ -1,0 +1,13 @@
+.\objects\unity_memory.o: ..\..\..\..\elab\3rd\Unity\unity_memory.c
+.\objects\unity_memory.o: ..\..\..\..\elab\3rd\Unity\unity_memory.h
+.\objects\unity_memory.o: D:\software\IDE\keil\ARM\ARMCC\Bin\..\include\stddef.h
+.\objects\unity_memory.o: D:\software\IDE\keil\ARM\ARMCC\Bin\..\include\stdlib.h
+.\objects\unity_memory.o: D:\software\IDE\keil\ARM\ARMCC\Bin\..\include\string.h
+.\objects\unity_memory.o: ..\..\..\..\elab\3rd\Unity\unity.h
+.\objects\unity_memory.o: ..\..\..\..\elab\3rd\Unity\unity_internals.h
+.\objects\unity_memory.o: ..\..\..\..\elab\3rd\Unity\unity_config.h
+.\objects\unity_memory.o: D:\software\IDE\keil\ARM\ARMCC\Bin\..\include\setjmp.h
+.\objects\unity_memory.o: D:\software\IDE\keil\ARM\ARMCC\Bin\..\include\math.h
+.\objects\unity_memory.o: D:\software\IDE\keil\ARM\ARMCC\Bin\..\include\stdint.h
+.\objects\unity_memory.o: D:\software\IDE\keil\ARM\ARMCC\Bin\..\include\limits.h
+.\objects\unity_memory.o: D:\software\IDE\keil\ARM\ARMCC\Bin\..\include\stdio.h

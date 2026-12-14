@@ -1,0 +1,14 @@
+.\objects\elab_pm.o: ..\..\..\..\elab\edf\elab_pm.c
+.\objects\elab_pm.o: ..\..\..\..\elab\edf\elab_pm.h
+.\objects\elab_pm.o: D:\software\IDE\keil\ARM\ARMCC\Bin\..\include\stdbool.h
+.\objects\elab_pm.o: ..\..\..\..\elab\3rd\FreeRTOS\include\FreeRTOS.h
+.\objects\elab_pm.o: D:\software\IDE\keil\ARM\ARMCC\Bin\..\include\stddef.h
+.\objects\elab_pm.o: D:\software\IDE\keil\ARM\ARMCC\Bin\..\include\stdint.h
+.\objects\elab_pm.o: ..\..\usr\FreeRTOSConfig.h
+.\objects\elab_pm.o: ..\..\..\..\elab\3rd\FreeRTOS\include\projdefs.h
+.\objects\elab_pm.o: ..\..\..\..\elab\3rd\FreeRTOS\include\portable.h
+.\objects\elab_pm.o: ..\..\..\..\elab\3rd\FreeRTOS\include\deprecated_definitions.h
+.\objects\elab_pm.o: ..\..\..\..\elab\3rd\FreeRTOS\portable\RVDS\ARM_CM3\portmacro.h
+.\objects\elab_pm.o: ..\..\..\..\elab\3rd\FreeRTOS\include\mpu_wrappers.h
+.\objects\elab_pm.o: ..\..\..\..\elab\3rd\FreeRTOS\include\task.h
+.\objects\elab_pm.o: ..\..\..\..\elab\3rd\FreeRTOS\include\list.h

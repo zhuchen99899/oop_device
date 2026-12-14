@@ -1,0 +1,15 @@
+.\objects\elab_log.o: ..\..\..\..\elab\common\elab_log.c
+.\objects\elab_log.o: ..\..\..\..\elab\common\elab_log.h
+.\objects\elab_log.o: ..\..\..\..\elab\common\elab_common.h
+.\objects\elab_log.o: ..\..\..\..\elab\common\elab_std.h
+.\objects\elab_log.o: D:\software\IDE\keil\ARM\ARMCC\Bin\..\include\stdint.h
+.\objects\elab_log.o: D:\software\IDE\keil\ARM\ARMCC\Bin\..\include\stddef.h
+.\objects\elab_log.o: D:\software\IDE\keil\ARM\ARMCC\Bin\..\include\stdlib.h
+.\objects\elab_log.o: D:\software\IDE\keil\ARM\ARMCC\Bin\..\include\string.h
+.\objects\elab_log.o: D:\software\IDE\keil\ARM\ARMCC\Bin\..\include\stdbool.h
+.\objects\elab_log.o: ..\..\..\..\elab\common\elab_def.h
+.\objects\elab_log.o: D:\software\IDE\keil\ARM\ARMCC\Bin\..\include\stdarg.h
+.\objects\elab_log.o: ..\..\usr\elab_config.h
+.\objects\elab_log.o: ..\..\..\..\elab\common\../os/cmsis_os.h
+.\objects\elab_log.o: D:\software\IDE\keil\ARM\ARMCC\Bin\..\include\inttypes.h
+.\objects\elab_log.o: D:\software\IDE\keil\ARM\ARMCC\Bin\..\include\stdio.h

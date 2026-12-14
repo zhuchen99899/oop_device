@@ -1,0 +1,32 @@
+elab_libaray/CMakeFiles/elab_libaray.dir/elib/elib_queue.c.obj: \
+ D:\work\Bilibili\oop_device\9.ELAB_NANO_Device\elab\elib\elib_queue.c \
+ D:\work\Bilibili\oop_device\9.ELAB_NANO_Device\elab\elib\elib_queue.h \
+ d:\software\embedded_tools\qp\qp\qtools\gnu_arm-none-eabi\lib\gcc\arm-none-eabi\10.3.1\include\stdint.h \
+ d:\software\embedded_tools\qp\qp\qtools\gnu_arm-none-eabi\arm-none-eabi\include\stdint.h \
+ d:\software\embedded_tools\qp\qp\qtools\gnu_arm-none-eabi\arm-none-eabi\include\machine\_default_types.h \
+ d:\software\embedded_tools\qp\qp\qtools\gnu_arm-none-eabi\arm-none-eabi\include\sys\features.h \
+ d:\software\embedded_tools\qp\qp\qtools\gnu_arm-none-eabi\arm-none-eabi\include\_newlib_version.h \
+ d:\software\embedded_tools\qp\qp\qtools\gnu_arm-none-eabi\arm-none-eabi\include\sys\_intsup.h \
+ d:\software\embedded_tools\qp\qp\qtools\gnu_arm-none-eabi\arm-none-eabi\include\sys\_stdint.h \
+ d:\software\embedded_tools\qp\qp\qtools\gnu_arm-none-eabi\lib\gcc\arm-none-eabi\10.3.1\include\stdbool.h \
+ d:\work\bilibili\oop_device\9.elab_nano_device\elab\common\elab_def.h \
+ d:\work\bilibili\oop_device\9.elab_nano_device\elab\common\elab_std.h \
+ d:\software\embedded_tools\qp\qp\qtools\gnu_arm-none-eabi\lib\gcc\arm-none-eabi\10.3.1\include\stddef.h \
+ d:\software\embedded_tools\qp\qp\qtools\gnu_arm-none-eabi\arm-none-eabi\include\stdlib.h \
+ d:\software\embedded_tools\qp\qp\qtools\gnu_arm-none-eabi\arm-none-eabi\include\machine\ieeefp.h \
+ d:\software\embedded_tools\qp\qp\qtools\gnu_arm-none-eabi\arm-none-eabi\include\_ansi.h \
+ d:\software\embedded_tools\qp\qp\qtools\gnu_arm-none-eabi\arm-none-eabi\include\newlib.h \
+ d:\software\embedded_tools\qp\qp\qtools\gnu_arm-none-eabi\arm-none-eabi\include\sys\config.h \
+ d:\software\embedded_tools\qp\qp\qtools\gnu_arm-none-eabi\arm-none-eabi\include\sys\reent.h \
+ d:\software\embedded_tools\qp\qp\qtools\gnu_arm-none-eabi\arm-none-eabi\include\_ansi.h \
+ d:\software\embedded_tools\qp\qp\qtools\gnu_arm-none-eabi\arm-none-eabi\include\sys\_types.h \
+ d:\software\embedded_tools\qp\qp\qtools\gnu_arm-none-eabi\arm-none-eabi\include\machine\_types.h \
+ d:\software\embedded_tools\qp\qp\qtools\gnu_arm-none-eabi\arm-none-eabi\include\sys\lock.h \
+ d:\software\embedded_tools\qp\qp\qtools\gnu_arm-none-eabi\arm-none-eabi\include\sys\cdefs.h \
+ d:\software\embedded_tools\qp\qp\qtools\gnu_arm-none-eabi\arm-none-eabi\include\machine\stdlib.h \
+ d:\software\embedded_tools\qp\qp\qtools\gnu_arm-none-eabi\arm-none-eabi\include\alloca.h \
+ d:\software\embedded_tools\qp\qp\qtools\gnu_arm-none-eabi\arm-none-eabi\include\string.h \
+ d:\software\embedded_tools\qp\qp\qtools\gnu_arm-none-eabi\arm-none-eabi\include\sys\_locale.h \
+ d:\software\embedded_tools\qp\qp\qtools\gnu_arm-none-eabi\arm-none-eabi\include\strings.h \
+ d:\software\embedded_tools\qp\qp\qtools\gnu_arm-none-eabi\arm-none-eabi\include\sys\string.h \
+ d:\software\embedded_tools\qp\qp\qtools\gnu_arm-none-eabi\lib\gcc\arm-none-eabi\10.3.1\include\stdarg.h

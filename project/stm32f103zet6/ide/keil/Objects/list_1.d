@@ -1,0 +1,12 @@
+.\objects\list_1.o: ..\..\..\..\elab\3rd\FreeRTOS\list.c
+.\objects\list_1.o: D:\software\IDE\keil\ARM\ARMCC\Bin\..\include\stdlib.h
+.\objects\list_1.o: ..\..\..\..\elab\3rd\FreeRTOS\include/FreeRTOS.h
+.\objects\list_1.o: D:\software\IDE\keil\ARM\ARMCC\Bin\..\include\stddef.h
+.\objects\list_1.o: D:\software\IDE\keil\ARM\ARMCC\Bin\..\include\stdint.h
+.\objects\list_1.o: ..\..\usr\FreeRTOSConfig.h
+.\objects\list_1.o: ..\..\..\..\elab\3rd\FreeRTOS\include/projdefs.h
+.\objects\list_1.o: ..\..\..\..\elab\3rd\FreeRTOS\include/portable.h
+.\objects\list_1.o: ..\..\..\..\elab\3rd\FreeRTOS\include/deprecated_definitions.h
+.\objects\list_1.o: ..\..\..\..\elab\3rd\FreeRTOS\portable\RVDS\ARM_CM3\portmacro.h
+.\objects\list_1.o: ..\..\..\..\elab\3rd\FreeRTOS\include/mpu_wrappers.h
+.\objects\list_1.o: ..\..\..\..\elab\3rd\FreeRTOS\include/list.h

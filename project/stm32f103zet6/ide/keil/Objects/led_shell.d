@@ -1,0 +1,12 @@
+.\objects\led_shell.o: ..\..\usr\app\led_shell.c
+.\objects\led_shell.o: ..\..\usr\app\led_app.h
+.\objects\led_shell.o: D:\software\IDE\keil\ARM\ARMCC\Bin\..\include\stdbool.h
+.\objects\led_shell.o: D:\software\IDE\keil\ARM\ARMCC\Bin\..\include\stdint.h
+.\objects\led_shell.o: ..\..\..\..\elab\3rd\Shell\shell.h
+.\objects\led_shell.o: ..\..\..\..\elab\3rd\Shell\shell_cfg.h
+.\objects\led_shell.o: ..\..\..\..\elab\3rd\Shell\../../common/elab_def.h
+.\objects\led_shell.o: ..\..\..\..\elab\3rd\Shell\../../common/elab_std.h
+.\objects\led_shell.o: D:\software\IDE\keil\ARM\ARMCC\Bin\..\include\stddef.h
+.\objects\led_shell.o: D:\software\IDE\keil\ARM\ARMCC\Bin\..\include\stdlib.h
+.\objects\led_shell.o: D:\software\IDE\keil\ARM\ARMCC\Bin\..\include\string.h
+.\objects\led_shell.o: D:\software\IDE\keil\ARM\ARMCC\Bin\..\include\stdarg.h

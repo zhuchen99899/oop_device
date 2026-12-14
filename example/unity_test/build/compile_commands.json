@@ -1,0 +1,428 @@
+[
+{
+  "directory": "D:/work/Bilibili/1.code/007.ELAB_NANO_Unity/example/unity_test/build",
+  "command": "D:\\software\\Embedded_tools\\qp\\qp\\qtools\\MinGW32\\bin\\cc.exe  @CMakeFiles/unity_example.dir/includes_C.rsp -g -o CMakeFiles\\unity_example.dir\\main.c.obj -c D:\\work\\Bilibili\\1.code\\007.ELAB_NANO_Unity\\example\\unity_test\\main.c",
+  "file": "D:/work/Bilibili/1.code/007.ELAB_NANO_Unity/example/unity_test/main.c",
+  "output": "CMakeFiles/unity_example.dir/main.c.obj"
+},
+{
+  "directory": "D:/work/Bilibili/1.code/007.ELAB_NANO_Unity/example/unity_test/build",
+  "command": "D:\\software\\Embedded_tools\\qp\\qp\\qtools\\MinGW32\\bin\\cc.exe  @CMakeFiles/unity_example.dir/includes_C.rsp -g -o CMakeFiles\\unity_example.dir\\unity_export.c.obj -c D:\\work\\Bilibili\\1.code\\007.ELAB_NANO_Unity\\example\\unity_test\\unity_export.c",
+  "file": "D:/work/Bilibili/1.code/007.ELAB_NANO_Unity/example/unity_test/unity_export.c",
+  "output": "CMakeFiles/unity_example.dir/unity_export.c.obj"
+},
+{
+  "directory": "D:/work/Bilibili/1.code/007.ELAB_NANO_Unity/example/unity_test/build",
+  "command": "D:\\software\\Embedded_tools\\qp\\qp\\qtools\\MinGW32\\bin\\cc.exe  @CMakeFiles/unity_example.dir/includes_C.rsp -g -o CMakeFiles\\unity_example.dir\\shell_export.c.obj -c D:\\work\\Bilibili\\1.code\\007.ELAB_NANO_Unity\\example\\unity_test\\shell_export.c",
+  "file": "D:/work/Bilibili/1.code/007.ELAB_NANO_Unity/example/unity_test/shell_export.c",
+  "output": "CMakeFiles/unity_example.dir/shell_export.c.obj"
+},
+{
+  "directory": "D:/work/Bilibili/1.code/007.ELAB_NANO_Unity/example/unity_test/build",
+  "command": "D:\\software\\Embedded_tools\\qp\\qp\\qtools\\MinGW32\\bin\\cc.exe  @CMakeFiles/unity_example.dir/includes_C.rsp -g -o CMakeFiles\\unity_example.dir\\elib\\test_hash_table.c.obj -c D:\\work\\Bilibili\\1.code\\007.ELAB_NANO_Unity\\example\\unity_test\\elib\\test_hash_table.c",
+  "file": "D:/work/Bilibili/1.code/007.ELAB_NANO_Unity/example/unity_test/elib/test_hash_table.c",
+  "output": "CMakeFiles/unity_example.dir/elib/test_hash_table.c.obj"
+},
+{
+  "directory": "D:/work/Bilibili/1.code/007.ELAB_NANO_Unity/example/unity_test/build",
+  "command": "D:\\software\\Embedded_tools\\qp\\qp\\qtools\\MinGW32\\bin\\cc.exe  @CMakeFiles/unity_example.dir/includes_C.rsp -g -o CMakeFiles\\unity_example.dir\\elib\\test_queue.c.obj -c D:\\work\\Bilibili\\1.code\\007.ELAB_NANO_Unity\\example\\unity_test\\elib\\test_queue.c",
+  "file": "D:/work/Bilibili/1.code/007.ELAB_NANO_Unity/example/unity_test/elib/test_queue.c",
+  "output": "CMakeFiles/unity_example.dir/elib/test_queue.c.obj"
+},
+{
+  "directory": "D:/work/Bilibili/1.code/007.ELAB_NANO_Unity/example/unity_test/build",
+  "command": "D:\\software\\Embedded_tools\\qp\\qp\\qtools\\MinGW32\\bin\\cc.exe  @CMakeFiles/unity_example.dir/includes_C.rsp -g -o CMakeFiles\\unity_example.dir\\os\\test_os_timer.c.obj -c D:\\work\\Bilibili\\1.code\\007.ELAB_NANO_Unity\\example\\unity_test\\os\\test_os_timer.c",
+  "file": "D:/work/Bilibili/1.code/007.ELAB_NANO_Unity/example/unity_test/os/test_os_timer.c",
+  "output": "CMakeFiles/unity_example.dir/os/test_os_timer.c.obj"
+},
+{
+  "directory": "D:/work/Bilibili/1.code/007.ELAB_NANO_Unity/example/unity_test/build",
+  "command": "D:\\software\\Embedded_tools\\qp\\qp\\qtools\\MinGW32\\bin\\cc.exe  @CMakeFiles/unity_example.dir/includes_C.rsp -g -o CMakeFiles\\unity_example.dir\\test_demo\\test_demo.c.obj -c D:\\work\\Bilibili\\1.code\\007.ELAB_NANO_Unity\\example\\unity_test\\test_demo\\test_demo.c",
+  "file": "D:/work/Bilibili/1.code/007.ELAB_NANO_Unity/example/unity_test/test_demo/test_demo.c",
+  "output": "CMakeFiles/unity_example.dir/test_demo/test_demo.c.obj"
+},
+{
+  "directory": "D:/work/Bilibili/1.code/007.ELAB_NANO_Unity/example/unity_test/build",
+  "command": "D:\\software\\Embedded_tools\\qp\\qp\\qtools\\MinGW32\\bin\\cc.exe  @CMakeFiles/unity_example.dir/includes_C.rsp -g -o CMakeFiles\\unity_example.dir\\D_\\work\\Bilibili\\1.code\\007.ELAB_NANO_Unity\\elab\\common\\elab_log.c.obj -c D:\\work\\Bilibili\\1.code\\007.ELAB_NANO_Unity\\elab\\common\\elab_log.c",
+  "file": "D:/work/Bilibili/1.code/007.ELAB_NANO_Unity/elab/common/elab_log.c",
+  "output": "CMakeFiles/unity_example.dir/D_/work/Bilibili/1.code/007.ELAB_NANO_Unity/elab/common/elab_log.c.obj"
+},
+{
+  "directory": "D:/work/Bilibili/1.code/007.ELAB_NANO_Unity/example/unity_test/build",
+  "command": "D:\\software\\Embedded_tools\\qp\\qp\\qtools\\MinGW32\\bin\\cc.exe  @CMakeFiles/unity_example.dir/includes_C.rsp -g -o CMakeFiles\\unity_example.dir\\D_\\work\\Bilibili\\1.code\\007.ELAB_NANO_Unity\\elab\\common\\elab_common.c.obj -c D:\\work\\Bilibili\\1.code\\007.ELAB_NANO_Unity\\elab\\common\\elab_common.c",
+  "file": "D:/work/Bilibili/1.code/007.ELAB_NANO_Unity/elab/common/elab_common.c",
+  "output": "CMakeFiles/unity_example.dir/D_/work/Bilibili/1.code/007.ELAB_NANO_Unity/elab/common/elab_common.c.obj"
+},
+{
+  "directory": "D:/work/Bilibili/1.code/007.ELAB_NANO_Unity/example/unity_test/build",
+  "command": "D:\\software\\Embedded_tools\\qp\\qp\\qtools\\MinGW32\\bin\\cc.exe  @CMakeFiles/unity_example.dir/includes_C.rsp -g -o CMakeFiles\\unity_example.dir\\D_\\work\\Bilibili\\1.code\\007.ELAB_NANO_Unity\\elab\\common\\elab_assert.c.obj -c D:\\work\\Bilibili\\1.code\\007.ELAB_NANO_Unity\\elab\\common\\elab_assert.c",
+  "file": "D:/work/Bilibili/1.code/007.ELAB_NANO_Unity/elab/common/elab_assert.c",
+  "output": "CMakeFiles/unity_example.dir/D_/work/Bilibili/1.code/007.ELAB_NANO_Unity/elab/common/elab_assert.c.obj"
+},
+{
+  "directory": "D:/work/Bilibili/1.code/007.ELAB_NANO_Unity/example/unity_test/build",
+  "command": "D:\\software\\Embedded_tools\\qp\\qp\\qtools\\MinGW32\\bin\\cc.exe  @CMakeFiles/unity_example.dir/includes_C.rsp -g -o CMakeFiles\\unity_example.dir\\D_\\work\\Bilibili\\1.code\\007.ELAB_NANO_Unity\\elab\\common\\elab_export.c.obj -c D:\\work\\Bilibili\\1.code\\007.ELAB_NANO_Unity\\elab\\common\\elab_export.c",
+  "file": "D:/work/Bilibili/1.code/007.ELAB_NANO_Unity/elab/common/elab_export.c",
+  "output": "CMakeFiles/unity_example.dir/D_/work/Bilibili/1.code/007.ELAB_NANO_Unity/elab/common/elab_export.c.obj"
+},
+{
+  "directory": "D:/work/Bilibili/1.code/007.ELAB_NANO_Unity/example/unity_test/build",
+  "command": "D:\\software\\Embedded_tools\\qp\\qp\\qtools\\MinGW32\\bin\\cc.exe  @CMakeFiles/unity_example.dir/includes_C.rsp -g -o CMakeFiles\\unity_example.dir\\D_\\work\\Bilibili\\1.code\\007.ELAB_NANO_Unity\\elab\\3rd\\list\\list_iterator.c.obj -c D:\\work\\Bilibili\\1.code\\007.ELAB_NANO_Unity\\elab\\3rd\\list\\list_iterator.c",
+  "file": "D:/work/Bilibili/1.code/007.ELAB_NANO_Unity/elab/3rd/list/list_iterator.c",
+  "output": "CMakeFiles/unity_example.dir/D_/work/Bilibili/1.code/007.ELAB_NANO_Unity/elab/3rd/list/list_iterator.c.obj"
+},
+{
+  "directory": "D:/work/Bilibili/1.code/007.ELAB_NANO_Unity/example/unity_test/build",
+  "command": "D:\\software\\Embedded_tools\\qp\\qp\\qtools\\MinGW32\\bin\\cc.exe  @CMakeFiles/unity_example.dir/includes_C.rsp -g -o CMakeFiles\\unity_example.dir\\D_\\work\\Bilibili\\1.code\\007.ELAB_NANO_Unity\\elab\\3rd\\list\\list_node.c.obj -c D:\\work\\Bilibili\\1.code\\007.ELAB_NANO_Unity\\elab\\3rd\\list\\list_node.c",
+  "file": "D:/work/Bilibili/1.code/007.ELAB_NANO_Unity/elab/3rd/list/list_node.c",
+  "output": "CMakeFiles/unity_example.dir/D_/work/Bilibili/1.code/007.ELAB_NANO_Unity/elab/3rd/list/list_node.c.obj"
+},
+{
+  "directory": "D:/work/Bilibili/1.code/007.ELAB_NANO_Unity/example/unity_test/build",
+  "command": "D:\\software\\Embedded_tools\\qp\\qp\\qtools\\MinGW32\\bin\\cc.exe  @CMakeFiles/unity_example.dir/includes_C.rsp -g -o CMakeFiles\\unity_example.dir\\D_\\work\\Bilibili\\1.code\\007.ELAB_NANO_Unity\\elab\\3rd\\list\\list.c.obj -c D:\\work\\Bilibili\\1.code\\007.ELAB_NANO_Unity\\elab\\3rd\\list\\list.c",
+  "file": "D:/work/Bilibili/1.code/007.ELAB_NANO_Unity/elab/3rd/list/list.c",
+  "output": "CMakeFiles/unity_example.dir/D_/work/Bilibili/1.code/007.ELAB_NANO_Unity/elab/3rd/list/list.c.obj"
+},
+{
+  "directory": "D:/work/Bilibili/1.code/007.ELAB_NANO_Unity/example/unity_test/build",
+  "command": "D:\\software\\Embedded_tools\\qp\\qp\\qtools\\MinGW32\\bin\\cc.exe  @CMakeFiles/unity_example.dir/includes_C.rsp -g -o CMakeFiles\\unity_example.dir\\D_\\work\\Bilibili\\1.code\\007.ELAB_NANO_Unity\\elab\\3rd\\lwrb\\lwrb.c.obj -c D:\\work\\Bilibili\\1.code\\007.ELAB_NANO_Unity\\elab\\3rd\\lwrb\\lwrb.c",
+  "file": "D:/work/Bilibili/1.code/007.ELAB_NANO_Unity/elab/3rd/lwrb/lwrb.c",
+  "output": "CMakeFiles/unity_example.dir/D_/work/Bilibili/1.code/007.ELAB_NANO_Unity/elab/3rd/lwrb/lwrb.c.obj"
+},
+{
+  "directory": "D:/work/Bilibili/1.code/007.ELAB_NANO_Unity/example/unity_test/build",
+  "command": "D:\\software\\Embedded_tools\\qp\\qp\\qtools\\MinGW32\\bin\\cc.exe  @CMakeFiles/unity_example.dir/includes_C.rsp -g -o CMakeFiles\\unity_example.dir\\D_\\work\\Bilibili\\1.code\\007.ELAB_NANO_Unity\\elab\\3rd\\ringbuf\\ringbuf.c.obj -c D:\\work\\Bilibili\\1.code\\007.ELAB_NANO_Unity\\elab\\3rd\\ringbuf\\ringbuf.c",
+  "file": "D:/work/Bilibili/1.code/007.ELAB_NANO_Unity/elab/3rd/ringbuf/ringbuf.c",
+  "output": "CMakeFiles/unity_example.dir/D_/work/Bilibili/1.code/007.ELAB_NANO_Unity/elab/3rd/ringbuf/ringbuf.c.obj"
+},
+{
+  "directory": "D:/work/Bilibili/1.code/007.ELAB_NANO_Unity/example/unity_test/build",
+  "command": "D:\\software\\Embedded_tools\\qp\\qp\\qtools\\MinGW32\\bin\\cc.exe  @CMakeFiles/unity_example.dir/includes_C.rsp -g -o CMakeFiles\\unity_example.dir\\D_\\work\\Bilibili\\1.code\\007.ELAB_NANO_Unity\\elab\\3rd\\state_machine\\state_machine.c.obj -c D:\\work\\Bilibili\\1.code\\007.ELAB_NANO_Unity\\elab\\3rd\\state_machine\\state_machine.c",
+  "file": "D:/work/Bilibili/1.code/007.ELAB_NANO_Unity/elab/3rd/state_machine/state_machine.c",
+  "output": "CMakeFiles/unity_example.dir/D_/work/Bilibili/1.code/007.ELAB_NANO_Unity/elab/3rd/state_machine/state_machine.c.obj"
+},
+{
+  "directory": "D:/work/Bilibili/1.code/007.ELAB_NANO_Unity/example/unity_test/build",
+  "command": "D:\\software\\Embedded_tools\\qp\\qp\\qtools\\MinGW32\\bin\\cc.exe  @CMakeFiles/unity_example.dir/includes_C.rsp -g -o CMakeFiles\\unity_example.dir\\D_\\work\\Bilibili\\1.code\\007.ELAB_NANO_Unity\\elab\\3rd\\Shell\\shell_cmd_list.c.obj -c D:\\work\\Bilibili\\1.code\\007.ELAB_NANO_Unity\\elab\\3rd\\Shell\\shell_cmd_list.c",
+  "file": "D:/work/Bilibili/1.code/007.ELAB_NANO_Unity/elab/3rd/Shell/shell_cmd_list.c",
+  "output": "CMakeFiles/unity_example.dir/D_/work/Bilibili/1.code/007.ELAB_NANO_Unity/elab/3rd/Shell/shell_cmd_list.c.obj"
+},
+{
+  "directory": "D:/work/Bilibili/1.code/007.ELAB_NANO_Unity/example/unity_test/build",
+  "command": "D:\\software\\Embedded_tools\\qp\\qp\\qtools\\MinGW32\\bin\\cc.exe  @CMakeFiles/unity_example.dir/includes_C.rsp -g -o CMakeFiles\\unity_example.dir\\D_\\work\\Bilibili\\1.code\\007.ELAB_NANO_Unity\\elab\\3rd\\Shell\\shell_companion.c.obj -c D:\\work\\Bilibili\\1.code\\007.ELAB_NANO_Unity\\elab\\3rd\\Shell\\shell_companion.c",
+  "file": "D:/work/Bilibili/1.code/007.ELAB_NANO_Unity/elab/3rd/Shell/shell_companion.c",
+  "output": "CMakeFiles/unity_example.dir/D_/work/Bilibili/1.code/007.ELAB_NANO_Unity/elab/3rd/Shell/shell_companion.c.obj"
+},
+{
+  "directory": "D:/work/Bilibili/1.code/007.ELAB_NANO_Unity/example/unity_test/build",
+  "command": "D:\\software\\Embedded_tools\\qp\\qp\\qtools\\MinGW32\\bin\\cc.exe  @CMakeFiles/unity_example.dir/includes_C.rsp -g -o CMakeFiles\\unity_example.dir\\D_\\work\\Bilibili\\1.code\\007.ELAB_NANO_Unity\\elab\\3rd\\Shell\\shell_ext.c.obj -c D:\\work\\Bilibili\\1.code\\007.ELAB_NANO_Unity\\elab\\3rd\\Shell\\shell_ext.c",
+  "file": "D:/work/Bilibili/1.code/007.ELAB_NANO_Unity/elab/3rd/Shell/shell_ext.c",
+  "output": "CMakeFiles/unity_example.dir/D_/work/Bilibili/1.code/007.ELAB_NANO_Unity/elab/3rd/Shell/shell_ext.c.obj"
+},
+{
+  "directory": "D:/work/Bilibili/1.code/007.ELAB_NANO_Unity/example/unity_test/build",
+  "command": "D:\\software\\Embedded_tools\\qp\\qp\\qtools\\MinGW32\\bin\\cc.exe  @CMakeFiles/unity_example.dir/includes_C.rsp -g -o CMakeFiles\\unity_example.dir\\D_\\work\\Bilibili\\1.code\\007.ELAB_NANO_Unity\\elab\\3rd\\Shell\\shell.c.obj -c D:\\work\\Bilibili\\1.code\\007.ELAB_NANO_Unity\\elab\\3rd\\Shell\\shell.c",
+  "file": "D:/work/Bilibili/1.code/007.ELAB_NANO_Unity/elab/3rd/Shell/shell.c",
+  "output": "CMakeFiles/unity_example.dir/D_/work/Bilibili/1.code/007.ELAB_NANO_Unity/elab/3rd/Shell/shell.c.obj"
+},
+{
+  "directory": "D:/work/Bilibili/1.code/007.ELAB_NANO_Unity/example/unity_test/build",
+  "command": "D:\\software\\Embedded_tools\\qp\\qp\\qtools\\MinGW32\\bin\\cc.exe  @CMakeFiles/unity_example.dir/includes_C.rsp -g -o CMakeFiles\\unity_example.dir\\D_\\work\\Bilibili\\1.code\\007.ELAB_NANO_Unity\\elab\\3rd\\Unity\\unity.c.obj -c D:\\work\\Bilibili\\1.code\\007.ELAB_NANO_Unity\\elab\\3rd\\Unity\\unity.c",
+  "file": "D:/work/Bilibili/1.code/007.ELAB_NANO_Unity/elab/3rd/Unity/unity.c",
+  "output": "CMakeFiles/unity_example.dir/D_/work/Bilibili/1.code/007.ELAB_NANO_Unity/elab/3rd/Unity/unity.c.obj"
+},
+{
+  "directory": "D:/work/Bilibili/1.code/007.ELAB_NANO_Unity/example/unity_test/build",
+  "command": "D:\\software\\Embedded_tools\\qp\\qp\\qtools\\MinGW32\\bin\\cc.exe  @CMakeFiles/unity_example.dir/includes_C.rsp -g -o CMakeFiles\\unity_example.dir\\D_\\work\\Bilibili\\1.code\\007.ELAB_NANO_Unity\\elab\\3rd\\Unity\\unity_fixture.c.obj -c D:\\work\\Bilibili\\1.code\\007.ELAB_NANO_Unity\\elab\\3rd\\Unity\\unity_fixture.c",
+  "file": "D:/work/Bilibili/1.code/007.ELAB_NANO_Unity/elab/3rd/Unity/unity_fixture.c",
+  "output": "CMakeFiles/unity_example.dir/D_/work/Bilibili/1.code/007.ELAB_NANO_Unity/elab/3rd/Unity/unity_fixture.c.obj"
+},
+{
+  "directory": "D:/work/Bilibili/1.code/007.ELAB_NANO_Unity/example/unity_test/build",
+  "command": "D:\\software\\Embedded_tools\\qp\\qp\\qtools\\MinGW32\\bin\\cc.exe  @CMakeFiles/unity_example.dir/includes_C.rsp -g -o CMakeFiles\\unity_example.dir\\D_\\work\\Bilibili\\1.code\\007.ELAB_NANO_Unity\\elab\\3rd\\Unity\\unity_memory.c.obj -c D:\\work\\Bilibili\\1.code\\007.ELAB_NANO_Unity\\elab\\3rd\\Unity\\unity_memory.c",
+  "file": "D:/work/Bilibili/1.code/007.ELAB_NANO_Unity/elab/3rd/Unity/unity_memory.c",
+  "output": "CMakeFiles/unity_example.dir/D_/work/Bilibili/1.code/007.ELAB_NANO_Unity/elab/3rd/Unity/unity_memory.c.obj"
+},
+{
+  "directory": "D:/work/Bilibili/1.code/007.ELAB_NANO_Unity/example/unity_test/build",
+  "command": "D:\\software\\Embedded_tools\\qp\\qp\\qtools\\MinGW32\\bin\\cc.exe  @CMakeFiles/unity_example.dir/includes_C.rsp -g -o CMakeFiles\\unity_example.dir\\D_\\work\\Bilibili\\1.code\\007.ELAB_NANO_Unity\\elab\\elib\\elib_crc.c.obj -c D:\\work\\Bilibili\\1.code\\007.ELAB_NANO_Unity\\elab\\elib\\elib_crc.c",
+  "file": "D:/work/Bilibili/1.code/007.ELAB_NANO_Unity/elab/elib/elib_crc.c",
+  "output": "CMakeFiles/unity_example.dir/D_/work/Bilibili/1.code/007.ELAB_NANO_Unity/elab/elib/elib_crc.c.obj"
+},
+{
+  "directory": "D:/work/Bilibili/1.code/007.ELAB_NANO_Unity/example/unity_test/build",
+  "command": "D:\\software\\Embedded_tools\\qp\\qp\\qtools\\MinGW32\\bin\\cc.exe  @CMakeFiles/unity_example.dir/includes_C.rsp -g -o CMakeFiles\\unity_example.dir\\D_\\work\\Bilibili\\1.code\\007.ELAB_NANO_Unity\\elab\\elib\\elib_queue.c.obj -c D:\\work\\Bilibili\\1.code\\007.ELAB_NANO_Unity\\elab\\elib\\elib_queue.c",
+  "file": "D:/work/Bilibili/1.code/007.ELAB_NANO_Unity/elab/elib/elib_queue.c",
+  "output": "CMakeFiles/unity_example.dir/D_/work/Bilibili/1.code/007.ELAB_NANO_Unity/elab/elib/elib_queue.c.obj"
+},
+{
+  "directory": "D:/work/Bilibili/1.code/007.ELAB_NANO_Unity/example/unity_test/build",
+  "command": "D:\\software\\Embedded_tools\\qp\\qp\\qtools\\MinGW32\\bin\\cc.exe  @CMakeFiles/unity_example.dir/includes_C.rsp -g -o CMakeFiles\\unity_example.dir\\D_\\work\\Bilibili\\1.code\\007.ELAB_NANO_Unity\\elab\\elib\\hash_table.c.obj -c D:\\work\\Bilibili\\1.code\\007.ELAB_NANO_Unity\\elab\\elib\\hash_table.c",
+  "file": "D:/work/Bilibili/1.code/007.ELAB_NANO_Unity/elab/elib/hash_table.c",
+  "output": "CMakeFiles/unity_example.dir/D_/work/Bilibili/1.code/007.ELAB_NANO_Unity/elab/elib/hash_table.c.obj"
+},
+{
+  "directory": "D:/work/Bilibili/1.code/007.ELAB_NANO_Unity/example/unity_test/build",
+  "command": "D:\\software\\Embedded_tools\\qp\\qp\\qtools\\MinGW32\\bin\\cc.exe  @CMakeFiles/unity_example.dir/includes_C.rsp -g -o CMakeFiles\\unity_example.dir\\D_\\work\\Bilibili\\1.code\\007.ELAB_NANO_Unity\\elab\\3rd\\xfusion\\xf_utils_log\\xf_utils_log_dump.c.obj -c D:\\work\\Bilibili\\1.code\\007.ELAB_NANO_Unity\\elab\\3rd\\xfusion\\xf_utils_log\\xf_utils_log_dump.c",
+  "file": "D:/work/Bilibili/1.code/007.ELAB_NANO_Unity/elab/3rd/xfusion/xf_utils_log/xf_utils_log_dump.c",
+  "output": "CMakeFiles/unity_example.dir/D_/work/Bilibili/1.code/007.ELAB_NANO_Unity/elab/3rd/xfusion/xf_utils_log/xf_utils_log_dump.c.obj"
+},
+{
+  "directory": "D:/work/Bilibili/1.code/007.ELAB_NANO_Unity/example/unity_test/build",
+  "command": "D:\\software\\Embedded_tools\\qp\\qp\\qtools\\MinGW32\\bin\\cc.exe  @CMakeFiles/unity_example.dir/includes_C.rsp -g -o CMakeFiles\\unity_example.dir\\D_\\work\\Bilibili\\1.code\\007.ELAB_NANO_Unity\\elab\\3rd\\FreeRTOS\\croutine.c.obj -c D:\\work\\Bilibili\\1.code\\007.ELAB_NANO_Unity\\elab\\3rd\\FreeRTOS\\croutine.c",
+  "file": "D:/work/Bilibili/1.code/007.ELAB_NANO_Unity/elab/3rd/FreeRTOS/croutine.c",
+  "output": "CMakeFiles/unity_example.dir/D_/work/Bilibili/1.code/007.ELAB_NANO_Unity/elab/3rd/FreeRTOS/croutine.c.obj"
+},
+{
+  "directory": "D:/work/Bilibili/1.code/007.ELAB_NANO_Unity/example/unity_test/build",
+  "command": "D:\\software\\Embedded_tools\\qp\\qp\\qtools\\MinGW32\\bin\\cc.exe  @CMakeFiles/unity_example.dir/includes_C.rsp -g -o CMakeFiles\\unity_example.dir\\D_\\work\\Bilibili\\1.code\\007.ELAB_NANO_Unity\\elab\\3rd\\FreeRTOS\\event_groups.c.obj -c D:\\work\\Bilibili\\1.code\\007.ELAB_NANO_Unity\\elab\\3rd\\FreeRTOS\\event_groups.c",
+  "file": "D:/work/Bilibili/1.code/007.ELAB_NANO_Unity/elab/3rd/FreeRTOS/event_groups.c",
+  "output": "CMakeFiles/unity_example.dir/D_/work/Bilibili/1.code/007.ELAB_NANO_Unity/elab/3rd/FreeRTOS/event_groups.c.obj"
+},
+{
+  "directory": "D:/work/Bilibili/1.code/007.ELAB_NANO_Unity/example/unity_test/build",
+  "command": "D:\\software\\Embedded_tools\\qp\\qp\\qtools\\MinGW32\\bin\\cc.exe  @CMakeFiles/unity_example.dir/includes_C.rsp -g -o CMakeFiles\\unity_example.dir\\D_\\work\\Bilibili\\1.code\\007.ELAB_NANO_Unity\\elab\\3rd\\FreeRTOS\\list.c.obj -c D:\\work\\Bilibili\\1.code\\007.ELAB_NANO_Unity\\elab\\3rd\\FreeRTOS\\list.c",
+  "file": "D:/work/Bilibili/1.code/007.ELAB_NANO_Unity/elab/3rd/FreeRTOS/list.c",
+  "output": "CMakeFiles/unity_example.dir/D_/work/Bilibili/1.code/007.ELAB_NANO_Unity/elab/3rd/FreeRTOS/list.c.obj"
+},
+{
+  "directory": "D:/work/Bilibili/1.code/007.ELAB_NANO_Unity/example/unity_test/build",
+  "command": "D:\\software\\Embedded_tools\\qp\\qp\\qtools\\MinGW32\\bin\\cc.exe  @CMakeFiles/unity_example.dir/includes_C.rsp -g -o CMakeFiles\\unity_example.dir\\D_\\work\\Bilibili\\1.code\\007.ELAB_NANO_Unity\\elab\\3rd\\FreeRTOS\\queue.c.obj -c D:\\work\\Bilibili\\1.code\\007.ELAB_NANO_Unity\\elab\\3rd\\FreeRTOS\\queue.c",
+  "file": "D:/work/Bilibili/1.code/007.ELAB_NANO_Unity/elab/3rd/FreeRTOS/queue.c",
+  "output": "CMakeFiles/unity_example.dir/D_/work/Bilibili/1.code/007.ELAB_NANO_Unity/elab/3rd/FreeRTOS/queue.c.obj"
+},
+{
+  "directory": "D:/work/Bilibili/1.code/007.ELAB_NANO_Unity/example/unity_test/build",
+  "command": "D:\\software\\Embedded_tools\\qp\\qp\\qtools\\MinGW32\\bin\\cc.exe  @CMakeFiles/unity_example.dir/includes_C.rsp -g -o CMakeFiles\\unity_example.dir\\D_\\work\\Bilibili\\1.code\\007.ELAB_NANO_Unity\\elab\\3rd\\FreeRTOS\\stream_buffer.c.obj -c D:\\work\\Bilibili\\1.code\\007.ELAB_NANO_Unity\\elab\\3rd\\FreeRTOS\\stream_buffer.c",
+  "file": "D:/work/Bilibili/1.code/007.ELAB_NANO_Unity/elab/3rd/FreeRTOS/stream_buffer.c",
+  "output": "CMakeFiles/unity_example.dir/D_/work/Bilibili/1.code/007.ELAB_NANO_Unity/elab/3rd/FreeRTOS/stream_buffer.c.obj"
+},
+{
+  "directory": "D:/work/Bilibili/1.code/007.ELAB_NANO_Unity/example/unity_test/build",
+  "command": "D:\\software\\Embedded_tools\\qp\\qp\\qtools\\MinGW32\\bin\\cc.exe  @CMakeFiles/unity_example.dir/includes_C.rsp -g -o CMakeFiles\\unity_example.dir\\D_\\work\\Bilibili\\1.code\\007.ELAB_NANO_Unity\\elab\\3rd\\FreeRTOS\\tasks.c.obj -c D:\\work\\Bilibili\\1.code\\007.ELAB_NANO_Unity\\elab\\3rd\\FreeRTOS\\tasks.c",
+  "file": "D:/work/Bilibili/1.code/007.ELAB_NANO_Unity/elab/3rd/FreeRTOS/tasks.c",
+  "output": "CMakeFiles/unity_example.dir/D_/work/Bilibili/1.code/007.ELAB_NANO_Unity/elab/3rd/FreeRTOS/tasks.c.obj"
+},
+{
+  "directory": "D:/work/Bilibili/1.code/007.ELAB_NANO_Unity/example/unity_test/build",
+  "command": "D:\\software\\Embedded_tools\\qp\\qp\\qtools\\MinGW32\\bin\\cc.exe  @CMakeFiles/unity_example.dir/includes_C.rsp -g -o CMakeFiles\\unity_example.dir\\D_\\work\\Bilibili\\1.code\\007.ELAB_NANO_Unity\\elab\\3rd\\FreeRTOS\\timers.c.obj -c D:\\work\\Bilibili\\1.code\\007.ELAB_NANO_Unity\\elab\\3rd\\FreeRTOS\\timers.c",
+  "file": "D:/work/Bilibili/1.code/007.ELAB_NANO_Unity/elab/3rd/FreeRTOS/timers.c",
+  "output": "CMakeFiles/unity_example.dir/D_/work/Bilibili/1.code/007.ELAB_NANO_Unity/elab/3rd/FreeRTOS/timers.c.obj"
+},
+{
+  "directory": "D:/work/Bilibili/1.code/007.ELAB_NANO_Unity/example/unity_test/build",
+  "command": "D:\\software\\Embedded_tools\\qp\\qp\\qtools\\MinGW32\\bin\\cc.exe  @CMakeFiles/unity_example.dir/includes_C.rsp -g -o CMakeFiles\\unity_example.dir\\D_\\work\\Bilibili\\1.code\\007.ELAB_NANO_Unity\\elab\\3rd\\FreeRTOS\\portable\\MemMang\\heap_4.c.obj -c D:\\work\\Bilibili\\1.code\\007.ELAB_NANO_Unity\\elab\\3rd\\FreeRTOS\\portable\\MemMang\\heap_4.c",
+  "file": "D:/work/Bilibili/1.code/007.ELAB_NANO_Unity/elab/3rd/FreeRTOS/portable/MemMang/heap_4.c",
+  "output": "CMakeFiles/unity_example.dir/D_/work/Bilibili/1.code/007.ELAB_NANO_Unity/elab/3rd/FreeRTOS/portable/MemMang/heap_4.c.obj"
+},
+{
+  "directory": "D:/work/Bilibili/1.code/007.ELAB_NANO_Unity/example/unity_test/build",
+  "command": "D:\\software\\Embedded_tools\\qp\\qp\\qtools\\MinGW32\\bin\\cc.exe  @CMakeFiles/unity_example.dir/includes_C.rsp -g -o CMakeFiles\\unity_example.dir\\D_\\work\\Bilibili\\1.code\\007.ELAB_NANO_Unity\\elab\\3rd\\FreeRTOS\\portable\\mingw\\port.c.obj -c D:\\work\\Bilibili\\1.code\\007.ELAB_NANO_Unity\\elab\\3rd\\FreeRTOS\\portable\\mingw\\port.c",
+  "file": "D:/work/Bilibili/1.code/007.ELAB_NANO_Unity/elab/3rd/FreeRTOS/portable/mingw/port.c",
+  "output": "CMakeFiles/unity_example.dir/D_/work/Bilibili/1.code/007.ELAB_NANO_Unity/elab/3rd/FreeRTOS/portable/mingw/port.c.obj"
+},
+{
+  "directory": "D:/work/Bilibili/1.code/007.ELAB_NANO_Unity/example/unity_test/build",
+  "command": "D:\\software\\Embedded_tools\\qp\\qp\\qtools\\MinGW32\\bin\\cc.exe  @CMakeFiles/unity_example.dir/includes_C.rsp -g -o CMakeFiles\\unity_example.dir\\D_\\work\\Bilibili\\1.code\\007.ELAB_NANO_Unity\\elab\\os\\win32\\cmsis_os_cb.c.obj -c D:\\work\\Bilibili\\1.code\\007.ELAB_NANO_Unity\\elab\\os\\win32\\cmsis_os_cb.c",
+  "file": "D:/work/Bilibili/1.code/007.ELAB_NANO_Unity/elab/os/win32/cmsis_os_cb.c",
+  "output": "CMakeFiles/unity_example.dir/D_/work/Bilibili/1.code/007.ELAB_NANO_Unity/elab/os/win32/cmsis_os_cb.c.obj"
+},
+{
+  "directory": "D:/work/Bilibili/1.code/007.ELAB_NANO_Unity/example/unity_test/build",
+  "command": "D:\\software\\Embedded_tools\\qp\\qp\\qtools\\MinGW32\\bin\\cc.exe  @CMakeFiles/unity_example.dir/includes_C.rsp -g -o CMakeFiles\\unity_example.dir\\D_\\work\\Bilibili\\1.code\\007.ELAB_NANO_Unity\\elab\\os\\win32\\cmsis_os.c.obj -c D:\\work\\Bilibili\\1.code\\007.ELAB_NANO_Unity\\elab\\os\\win32\\cmsis_os.c",
+  "file": "D:/work/Bilibili/1.code/007.ELAB_NANO_Unity/elab/os/win32/cmsis_os.c",
+  "output": "CMakeFiles/unity_example.dir/D_/work/Bilibili/1.code/007.ELAB_NANO_Unity/elab/os/win32/cmsis_os.c.obj"
+},
+{
+  "directory": "D:/work/Bilibili/1.code/007.ELAB_NANO_Unity/example/unity_test/build/elab_libaray",
+  "command": "D:\\software\\Embedded_tools\\qp\\qp\\qtools\\MinGW32\\bin\\cc.exe  @CMakeFiles/elab_libaray.dir/includes_C.rsp -g -o CMakeFiles\\elab_libaray.dir\\common\\elab_log.c.obj -c D:\\work\\Bilibili\\1.code\\007.ELAB_NANO_Unity\\elab\\common\\elab_log.c",
+  "file": "D:/work/Bilibili/1.code/007.ELAB_NANO_Unity/elab/common/elab_log.c",
+  "output": "elab_libaray/CMakeFiles/elab_libaray.dir/common/elab_log.c.obj"
+},
+{
+  "directory": "D:/work/Bilibili/1.code/007.ELAB_NANO_Unity/example/unity_test/build/elab_libaray",
+  "command": "D:\\software\\Embedded_tools\\qp\\qp\\qtools\\MinGW32\\bin\\cc.exe  @CMakeFiles/elab_libaray.dir/includes_C.rsp -g -o CMakeFiles\\elab_libaray.dir\\common\\elab_common.c.obj -c D:\\work\\Bilibili\\1.code\\007.ELAB_NANO_Unity\\elab\\common\\elab_common.c",
+  "file": "D:/work/Bilibili/1.code/007.ELAB_NANO_Unity/elab/common/elab_common.c",
+  "output": "elab_libaray/CMakeFiles/elab_libaray.dir/common/elab_common.c.obj"
+},
+{
+  "directory": "D:/work/Bilibili/1.code/007.ELAB_NANO_Unity/example/unity_test/build/elab_libaray",
+  "command": "D:\\software\\Embedded_tools\\qp\\qp\\qtools\\MinGW32\\bin\\cc.exe  @CMakeFiles/elab_libaray.dir/includes_C.rsp -g -o CMakeFiles\\elab_libaray.dir\\common\\elab_assert.c.obj -c D:\\work\\Bilibili\\1.code\\007.ELAB_NANO_Unity\\elab\\common\\elab_assert.c",
+  "file": "D:/work/Bilibili/1.code/007.ELAB_NANO_Unity/elab/common/elab_assert.c",
+  "output": "elab_libaray/CMakeFiles/elab_libaray.dir/common/elab_assert.c.obj"
+},
+{
+  "directory": "D:/work/Bilibili/1.code/007.ELAB_NANO_Unity/example/unity_test/build/elab_libaray",
+  "command": "D:\\software\\Embedded_tools\\qp\\qp\\qtools\\MinGW32\\bin\\cc.exe  @CMakeFiles/elab_libaray.dir/includes_C.rsp -g -o CMakeFiles\\elab_libaray.dir\\common\\elab_export.c.obj -c D:\\work\\Bilibili\\1.code\\007.ELAB_NANO_Unity\\elab\\common\\elab_export.c",
+  "file": "D:/work/Bilibili/1.code/007.ELAB_NANO_Unity/elab/common/elab_export.c",
+  "output": "elab_libaray/CMakeFiles/elab_libaray.dir/common/elab_export.c.obj"
+},
+{
+  "directory": "D:/work/Bilibili/1.code/007.ELAB_NANO_Unity/example/unity_test/build/elab_libaray",
+  "command": "D:\\software\\Embedded_tools\\qp\\qp\\qtools\\MinGW32\\bin\\cc.exe  @CMakeFiles/elab_libaray.dir/includes_C.rsp -g -o CMakeFiles\\elab_libaray.dir\\3rd\\list\\list_iterator.c.obj -c D:\\work\\Bilibili\\1.code\\007.ELAB_NANO_Unity\\elab\\3rd\\list\\list_iterator.c",
+  "file": "D:/work/Bilibili/1.code/007.ELAB_NANO_Unity/elab/3rd/list/list_iterator.c",
+  "output": "elab_libaray/CMakeFiles/elab_libaray.dir/3rd/list/list_iterator.c.obj"
+},
+{
+  "directory": "D:/work/Bilibili/1.code/007.ELAB_NANO_Unity/example/unity_test/build/elab_libaray",
+  "command": "D:\\software\\Embedded_tools\\qp\\qp\\qtools\\MinGW32\\bin\\cc.exe  @CMakeFiles/elab_libaray.dir/includes_C.rsp -g -o CMakeFiles\\elab_libaray.dir\\3rd\\list\\list_node.c.obj -c D:\\work\\Bilibili\\1.code\\007.ELAB_NANO_Unity\\elab\\3rd\\list\\list_node.c",
+  "file": "D:/work/Bilibili/1.code/007.ELAB_NANO_Unity/elab/3rd/list/list_node.c",
+  "output": "elab_libaray/CMakeFiles/elab_libaray.dir/3rd/list/list_node.c.obj"
+},
+{
+  "directory": "D:/work/Bilibili/1.code/007.ELAB_NANO_Unity/example/unity_test/build/elab_libaray",
+  "command": "D:\\software\\Embedded_tools\\qp\\qp\\qtools\\MinGW32\\bin\\cc.exe  @CMakeFiles/elab_libaray.dir/includes_C.rsp -g -o CMakeFiles\\elab_libaray.dir\\3rd\\list\\list.c.obj -c D:\\work\\Bilibili\\1.code\\007.ELAB_NANO_Unity\\elab\\3rd\\list\\list.c",
+  "file": "D:/work/Bilibili/1.code/007.ELAB_NANO_Unity/elab/3rd/list/list.c",
+  "output": "elab_libaray/CMakeFiles/elab_libaray.dir/3rd/list/list.c.obj"
+},
+{
+  "directory": "D:/work/Bilibili/1.code/007.ELAB_NANO_Unity/example/unity_test/build/elab_libaray",
+  "command": "D:\\software\\Embedded_tools\\qp\\qp\\qtools\\MinGW32\\bin\\cc.exe  @CMakeFiles/elab_libaray.dir/includes_C.rsp -g -o CMakeFiles\\elab_libaray.dir\\3rd\\lwrb\\lwrb.c.obj -c D:\\work\\Bilibili\\1.code\\007.ELAB_NANO_Unity\\elab\\3rd\\lwrb\\lwrb.c",
+  "file": "D:/work/Bilibili/1.code/007.ELAB_NANO_Unity/elab/3rd/lwrb/lwrb.c",
+  "output": "elab_libaray/CMakeFiles/elab_libaray.dir/3rd/lwrb/lwrb.c.obj"
+},
+{
+  "directory": "D:/work/Bilibili/1.code/007.ELAB_NANO_Unity/example/unity_test/build/elab_libaray",
+  "command": "D:\\software\\Embedded_tools\\qp\\qp\\qtools\\MinGW32\\bin\\cc.exe  @CMakeFiles/elab_libaray.dir/includes_C.rsp -g -o CMakeFiles\\elab_libaray.dir\\3rd\\ringbuf\\ringbuf.c.obj -c D:\\work\\Bilibili\\1.code\\007.ELAB_NANO_Unity\\elab\\3rd\\ringbuf\\ringbuf.c",
+  "file": "D:/work/Bilibili/1.code/007.ELAB_NANO_Unity/elab/3rd/ringbuf/ringbuf.c",
+  "output": "elab_libaray/CMakeFiles/elab_libaray.dir/3rd/ringbuf/ringbuf.c.obj"
+},
+{
+  "directory": "D:/work/Bilibili/1.code/007.ELAB_NANO_Unity/example/unity_test/build/elab_libaray",
+  "command": "D:\\software\\Embedded_tools\\qp\\qp\\qtools\\MinGW32\\bin\\cc.exe  @CMakeFiles/elab_libaray.dir/includes_C.rsp -g -o CMakeFiles\\elab_libaray.dir\\3rd\\state_machine\\state_machine.c.obj -c D:\\work\\Bilibili\\1.code\\007.ELAB_NANO_Unity\\elab\\3rd\\state_machine\\state_machine.c",
+  "file": "D:/work/Bilibili/1.code/007.ELAB_NANO_Unity/elab/3rd/state_machine/state_machine.c",
+  "output": "elab_libaray/CMakeFiles/elab_libaray.dir/3rd/state_machine/state_machine.c.obj"
+},
+{
+  "directory": "D:/work/Bilibili/1.code/007.ELAB_NANO_Unity/example/unity_test/build/elab_libaray",
+  "command": "D:\\software\\Embedded_tools\\qp\\qp\\qtools\\MinGW32\\bin\\cc.exe  @CMakeFiles/elab_libaray.dir/includes_C.rsp -g -o CMakeFiles\\elab_libaray.dir\\3rd\\Shell\\shell_cmd_list.c.obj -c D:\\work\\Bilibili\\1.code\\007.ELAB_NANO_Unity\\elab\\3rd\\Shell\\shell_cmd_list.c",
+  "file": "D:/work/Bilibili/1.code/007.ELAB_NANO_Unity/elab/3rd/Shell/shell_cmd_list.c",
+  "output": "elab_libaray/CMakeFiles/elab_libaray.dir/3rd/Shell/shell_cmd_list.c.obj"
+},
+{
+  "directory": "D:/work/Bilibili/1.code/007.ELAB_NANO_Unity/example/unity_test/build/elab_libaray",
+  "command": "D:\\software\\Embedded_tools\\qp\\qp\\qtools\\MinGW32\\bin\\cc.exe  @CMakeFiles/elab_libaray.dir/includes_C.rsp -g -o CMakeFiles\\elab_libaray.dir\\3rd\\Shell\\shell_companion.c.obj -c D:\\work\\Bilibili\\1.code\\007.ELAB_NANO_Unity\\elab\\3rd\\Shell\\shell_companion.c",
+  "file": "D:/work/Bilibili/1.code/007.ELAB_NANO_Unity/elab/3rd/Shell/shell_companion.c",
+  "output": "elab_libaray/CMakeFiles/elab_libaray.dir/3rd/Shell/shell_companion.c.obj"
+},
+{
+  "directory": "D:/work/Bilibili/1.code/007.ELAB_NANO_Unity/example/unity_test/build/elab_libaray",
+  "command": "D:\\software\\Embedded_tools\\qp\\qp\\qtools\\MinGW32\\bin\\cc.exe  @CMakeFiles/elab_libaray.dir/includes_C.rsp -g -o CMakeFiles\\elab_libaray.dir\\3rd\\Shell\\shell_ext.c.obj -c D:\\work\\Bilibili\\1.code\\007.ELAB_NANO_Unity\\elab\\3rd\\Shell\\shell_ext.c",
+  "file": "D:/work/Bilibili/1.code/007.ELAB_NANO_Unity/elab/3rd/Shell/shell_ext.c",
+  "output": "elab_libaray/CMakeFiles/elab_libaray.dir/3rd/Shell/shell_ext.c.obj"
+},
+{
+  "directory": "D:/work/Bilibili/1.code/007.ELAB_NANO_Unity/example/unity_test/build/elab_libaray",
+  "command": "D:\\software\\Embedded_tools\\qp\\qp\\qtools\\MinGW32\\bin\\cc.exe  @CMakeFiles/elab_libaray.dir/includes_C.rsp -g -o CMakeFiles\\elab_libaray.dir\\3rd\\Shell\\shell.c.obj -c D:\\work\\Bilibili\\1.code\\007.ELAB_NANO_Unity\\elab\\3rd\\Shell\\shell.c",
+  "file": "D:/work/Bilibili/1.code/007.ELAB_NANO_Unity/elab/3rd/Shell/shell.c",
+  "output": "elab_libaray/CMakeFiles/elab_libaray.dir/3rd/Shell/shell.c.obj"
+},
+{
+  "directory": "D:/work/Bilibili/1.code/007.ELAB_NANO_Unity/example/unity_test/build/elab_libaray",
+  "command": "D:\\software\\Embedded_tools\\qp\\qp\\qtools\\MinGW32\\bin\\cc.exe  @CMakeFiles/elab_libaray.dir/includes_C.rsp -g -o CMakeFiles\\elab_libaray.dir\\3rd\\Unity\\unity.c.obj -c D:\\work\\Bilibili\\1.code\\007.ELAB_NANO_Unity\\elab\\3rd\\Unity\\unity.c",
+  "file": "D:/work/Bilibili/1.code/007.ELAB_NANO_Unity/elab/3rd/Unity/unity.c",
+  "output": "elab_libaray/CMakeFiles/elab_libaray.dir/3rd/Unity/unity.c.obj"
+},
+{
+  "directory": "D:/work/Bilibili/1.code/007.ELAB_NANO_Unity/example/unity_test/build/elab_libaray",
+  "command": "D:\\software\\Embedded_tools\\qp\\qp\\qtools\\MinGW32\\bin\\cc.exe  @CMakeFiles/elab_libaray.dir/includes_C.rsp -g -o CMakeFiles\\elab_libaray.dir\\3rd\\Unity\\unity_fixture.c.obj -c D:\\work\\Bilibili\\1.code\\007.ELAB_NANO_Unity\\elab\\3rd\\Unity\\unity_fixture.c",
+  "file": "D:/work/Bilibili/1.code/007.ELAB_NANO_Unity/elab/3rd/Unity/unity_fixture.c",
+  "output": "elab_libaray/CMakeFiles/elab_libaray.dir/3rd/Unity/unity_fixture.c.obj"
+},
+{
+  "directory": "D:/work/Bilibili/1.code/007.ELAB_NANO_Unity/example/unity_test/build/elab_libaray",
+  "command": "D:\\software\\Embedded_tools\\qp\\qp\\qtools\\MinGW32\\bin\\cc.exe  @CMakeFiles/elab_libaray.dir/includes_C.rsp -g -o CMakeFiles\\elab_libaray.dir\\3rd\\Unity\\unity_memory.c.obj -c D:\\work\\Bilibili\\1.code\\007.ELAB_NANO_Unity\\elab\\3rd\\Unity\\unity_memory.c",
+  "file": "D:/work/Bilibili/1.code/007.ELAB_NANO_Unity/elab/3rd/Unity/unity_memory.c",
+  "output": "elab_libaray/CMakeFiles/elab_libaray.dir/3rd/Unity/unity_memory.c.obj"
+},
+{
+  "directory": "D:/work/Bilibili/1.code/007.ELAB_NANO_Unity/example/unity_test/build/elab_libaray",
+  "command": "D:\\software\\Embedded_tools\\qp\\qp\\qtools\\MinGW32\\bin\\cc.exe  @CMakeFiles/elab_libaray.dir/includes_C.rsp -g -o CMakeFiles\\elab_libaray.dir\\elib\\elib_crc.c.obj -c D:\\work\\Bilibili\\1.code\\007.ELAB_NANO_Unity\\elab\\elib\\elib_crc.c",
+  "file": "D:/work/Bilibili/1.code/007.ELAB_NANO_Unity/elab/elib/elib_crc.c",
+  "output": "elab_libaray/CMakeFiles/elab_libaray.dir/elib/elib_crc.c.obj"
+},
+{
+  "directory": "D:/work/Bilibili/1.code/007.ELAB_NANO_Unity/example/unity_test/build/elab_libaray",
+  "command": "D:\\software\\Embedded_tools\\qp\\qp\\qtools\\MinGW32\\bin\\cc.exe  @CMakeFiles/elab_libaray.dir/includes_C.rsp -g -o CMakeFiles\\elab_libaray.dir\\elib\\elib_queue.c.obj -c D:\\work\\Bilibili\\1.code\\007.ELAB_NANO_Unity\\elab\\elib\\elib_queue.c",
+  "file": "D:/work/Bilibili/1.code/007.ELAB_NANO_Unity/elab/elib/elib_queue.c",
+  "output": "elab_libaray/CMakeFiles/elab_libaray.dir/elib/elib_queue.c.obj"
+},
+{
+  "directory": "D:/work/Bilibili/1.code/007.ELAB_NANO_Unity/example/unity_test/build/elab_libaray",
+  "command": "D:\\software\\Embedded_tools\\qp\\qp\\qtools\\MinGW32\\bin\\cc.exe  @CMakeFiles/elab_libaray.dir/includes_C.rsp -g -o CMakeFiles\\elab_libaray.dir\\elib\\hash_table.c.obj -c D:\\work\\Bilibili\\1.code\\007.ELAB_NANO_Unity\\elab\\elib\\hash_table.c",
+  "file": "D:/work/Bilibili/1.code/007.ELAB_NANO_Unity/elab/elib/hash_table.c",
+  "output": "elab_libaray/CMakeFiles/elab_libaray.dir/elib/hash_table.c.obj"
+},
+{
+  "directory": "D:/work/Bilibili/1.code/007.ELAB_NANO_Unity/example/unity_test/build/elab_libaray",
+  "command": "D:\\software\\Embedded_tools\\qp\\qp\\qtools\\MinGW32\\bin\\cc.exe  @CMakeFiles/elab_libaray.dir/includes_C.rsp -g -o CMakeFiles\\elab_libaray.dir\\3rd\\xfusion\\xf_utils_log\\xf_utils_log_dump.c.obj -c D:\\work\\Bilibili\\1.code\\007.ELAB_NANO_Unity\\elab\\3rd\\xfusion\\xf_utils_log\\xf_utils_log_dump.c",
+  "file": "D:/work/Bilibili/1.code/007.ELAB_NANO_Unity/elab/3rd/xfusion/xf_utils_log/xf_utils_log_dump.c",
+  "output": "elab_libaray/CMakeFiles/elab_libaray.dir/3rd/xfusion/xf_utils_log/xf_utils_log_dump.c.obj"
+},
+{
+  "directory": "D:/work/Bilibili/1.code/007.ELAB_NANO_Unity/example/unity_test/build/elab_libaray",
+  "command": "D:\\software\\Embedded_tools\\qp\\qp\\qtools\\MinGW32\\bin\\cc.exe  @CMakeFiles/elab_libaray.dir/includes_C.rsp -g -o CMakeFiles\\elab_libaray.dir\\3rd\\FreeRTOS\\croutine.c.obj -c D:\\work\\Bilibili\\1.code\\007.ELAB_NANO_Unity\\elab\\3rd\\FreeRTOS\\croutine.c",
+  "file": "D:/work/Bilibili/1.code/007.ELAB_NANO_Unity/elab/3rd/FreeRTOS/croutine.c",
+  "output": "elab_libaray/CMakeFiles/elab_libaray.dir/3rd/FreeRTOS/croutine.c.obj"
+},
+{
+  "directory": "D:/work/Bilibili/1.code/007.ELAB_NANO_Unity/example/unity_test/build/elab_libaray",
+  "command": "D:\\software\\Embedded_tools\\qp\\qp\\qtools\\MinGW32\\bin\\cc.exe  @CMakeFiles/elab_libaray.dir/includes_C.rsp -g -o CMakeFiles\\elab_libaray.dir\\3rd\\FreeRTOS\\event_groups.c.obj -c D:\\work\\Bilibili\\1.code\\007.ELAB_NANO_Unity\\elab\\3rd\\FreeRTOS\\event_groups.c",
+  "file": "D:/work/Bilibili/1.code/007.ELAB_NANO_Unity/elab/3rd/FreeRTOS/event_groups.c",
+  "output": "elab_libaray/CMakeFiles/elab_libaray.dir/3rd/FreeRTOS/event_groups.c.obj"
+},
+{
+  "directory": "D:/work/Bilibili/1.code/007.ELAB_NANO_Unity/example/unity_test/build/elab_libaray",
+  "command": "D:\\software\\Embedded_tools\\qp\\qp\\qtools\\MinGW32\\bin\\cc.exe  @CMakeFiles/elab_libaray.dir/includes_C.rsp -g -o CMakeFiles\\elab_libaray.dir\\3rd\\FreeRTOS\\list.c.obj -c D:\\work\\Bilibili\\1.code\\007.ELAB_NANO_Unity\\elab\\3rd\\FreeRTOS\\list.c",
+  "file": "D:/work/Bilibili/1.code/007.ELAB_NANO_Unity/elab/3rd/FreeRTOS/list.c",
+  "output": "elab_libaray/CMakeFiles/elab_libaray.dir/3rd/FreeRTOS/list.c.obj"
+},
+{
+  "directory": "D:/work/Bilibili/1.code/007.ELAB_NANO_Unity/example/unity_test/build/elab_libaray",
+  "command": "D:\\software\\Embedded_tools\\qp\\qp\\qtools\\MinGW32\\bin\\cc.exe  @CMakeFiles/elab_libaray.dir/includes_C.rsp -g -o CMakeFiles\\elab_libaray.dir\\3rd\\FreeRTOS\\queue.c.obj -c D:\\work\\Bilibili\\1.code\\007.ELAB_NANO_Unity\\elab\\3rd\\FreeRTOS\\queue.c",
+  "file": "D:/work/Bilibili/1.code/007.ELAB_NANO_Unity/elab/3rd/FreeRTOS/queue.c",
+  "output": "elab_libaray/CMakeFiles/elab_libaray.dir/3rd/FreeRTOS/queue.c.obj"
+},
+{
+  "directory": "D:/work/Bilibili/1.code/007.ELAB_NANO_Unity/example/unity_test/build/elab_libaray",
+  "command": "D:\\software\\Embedded_tools\\qp\\qp\\qtools\\MinGW32\\bin\\cc.exe  @CMakeFiles/elab_libaray.dir/includes_C.rsp -g -o CMakeFiles\\elab_libaray.dir\\3rd\\FreeRTOS\\stream_buffer.c.obj -c D:\\work\\Bilibili\\1.code\\007.ELAB_NANO_Unity\\elab\\3rd\\FreeRTOS\\stream_buffer.c",
+  "file": "D:/work/Bilibili/1.code/007.ELAB_NANO_Unity/elab/3rd/FreeRTOS/stream_buffer.c",
+  "output": "elab_libaray/CMakeFiles/elab_libaray.dir/3rd/FreeRTOS/stream_buffer.c.obj"
+},
+{
+  "directory": "D:/work/Bilibili/1.code/007.ELAB_NANO_Unity/example/unity_test/build/elab_libaray",
+  "command": "D:\\software\\Embedded_tools\\qp\\qp\\qtools\\MinGW32\\bin\\cc.exe  @CMakeFiles/elab_libaray.dir/includes_C.rsp -g -o CMakeFiles\\elab_libaray.dir\\3rd\\FreeRTOS\\tasks.c.obj -c D:\\work\\Bilibili\\1.code\\007.ELAB_NANO_Unity\\elab\\3rd\\FreeRTOS\\tasks.c",
+  "file": "D:/work/Bilibili/1.code/007.ELAB_NANO_Unity/elab/3rd/FreeRTOS/tasks.c",
+  "output": "elab_libaray/CMakeFiles/elab_libaray.dir/3rd/FreeRTOS/tasks.c.obj"
+},
+{
+  "directory": "D:/work/Bilibili/1.code/007.ELAB_NANO_Unity/example/unity_test/build/elab_libaray",
+  "command": "D:\\software\\Embedded_tools\\qp\\qp\\qtools\\MinGW32\\bin\\cc.exe  @CMakeFiles/elab_libaray.dir/includes_C.rsp -g -o CMakeFiles\\elab_libaray.dir\\3rd\\FreeRTOS\\timers.c.obj -c D:\\work\\Bilibili\\1.code\\007.ELAB_NANO_Unity\\elab\\3rd\\FreeRTOS\\timers.c",
+  "file": "D:/work/Bilibili/1.code/007.ELAB_NANO_Unity/elab/3rd/FreeRTOS/timers.c",
+  "output": "elab_libaray/CMakeFiles/elab_libaray.dir/3rd/FreeRTOS/timers.c.obj"
+},
+{
+  "directory": "D:/work/Bilibili/1.code/007.ELAB_NANO_Unity/example/unity_test/build/elab_libaray",
+  "command": "D:\\software\\Embedded_tools\\qp\\qp\\qtools\\MinGW32\\bin\\cc.exe  @CMakeFiles/elab_libaray.dir/includes_C.rsp -g -o CMakeFiles\\elab_libaray.dir\\3rd\\FreeRTOS\\portable\\MemMang\\heap_4.c.obj -c D:\\work\\Bilibili\\1.code\\007.ELAB_NANO_Unity\\elab\\3rd\\FreeRTOS\\portable\\MemMang\\heap_4.c",
+  "file": "D:/work/Bilibili/1.code/007.ELAB_NANO_Unity/elab/3rd/FreeRTOS/portable/MemMang/heap_4.c",
+  "output": "elab_libaray/CMakeFiles/elab_libaray.dir/3rd/FreeRTOS/portable/MemMang/heap_4.c.obj"
+},
+{
+  "directory": "D:/work/Bilibili/1.code/007.ELAB_NANO_Unity/example/unity_test/build/elab_libaray",
+  "command": "D:\\software\\Embedded_tools\\qp\\qp\\qtools\\MinGW32\\bin\\cc.exe  @CMakeFiles/elab_libaray.dir/includes_C.rsp -g -o CMakeFiles\\elab_libaray.dir\\3rd\\FreeRTOS\\portable\\mingw\\port.c.obj -c D:\\work\\Bilibili\\1.code\\007.ELAB_NANO_Unity\\elab\\3rd\\FreeRTOS\\portable\\mingw\\port.c",
+  "file": "D:/work/Bilibili/1.code/007.ELAB_NANO_Unity/elab/3rd/FreeRTOS/portable/mingw/port.c",
+  "output": "elab_libaray/CMakeFiles/elab_libaray.dir/3rd/FreeRTOS/portable/mingw/port.c.obj"
+},
+{
+  "directory": "D:/work/Bilibili/1.code/007.ELAB_NANO_Unity/example/unity_test/build/elab_libaray",
+  "command": "D:\\software\\Embedded_tools\\qp\\qp\\qtools\\MinGW32\\bin\\cc.exe  @CMakeFiles/elab_libaray.dir/includes_C.rsp -g -o CMakeFiles\\elab_libaray.dir\\os\\win32\\cmsis_os_cb.c.obj -c D:\\work\\Bilibili\\1.code\\007.ELAB_NANO_Unity\\elab\\os\\win32\\cmsis_os_cb.c",
+  "file": "D:/work/Bilibili/1.code/007.ELAB_NANO_Unity/elab/os/win32/cmsis_os_cb.c",
+  "output": "elab_libaray/CMakeFiles/elab_libaray.dir/os/win32/cmsis_os_cb.c.obj"
+},
+{
+  "directory": "D:/work/Bilibili/1.code/007.ELAB_NANO_Unity/example/unity_test/build/elab_libaray",
+  "command": "D:\\software\\Embedded_tools\\qp\\qp\\qtools\\MinGW32\\bin\\cc.exe  @CMakeFiles/elab_libaray.dir/includes_C.rsp -g -o CMakeFiles\\elab_libaray.dir\\os\\win32\\cmsis_os.c.obj -c D:\\work\\Bilibili\\1.code\\007.ELAB_NANO_Unity\\elab\\os\\win32\\cmsis_os.c",
+  "file": "D:/work/Bilibili/1.code/007.ELAB_NANO_Unity/elab/os/win32/cmsis_os.c",
+  "output": "elab_libaray/CMakeFiles/elab_libaray.dir/os/win32/cmsis_os.c.obj"
+}
+]

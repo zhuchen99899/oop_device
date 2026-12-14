@@ -1,0 +1,23 @@
+choice EKIT_ASSERT_BACKEND
+    prompt "eKit assertion backend"
+    default EKIT_ASSERT_STD
+    help
+      Select the assertion implementation used by EKIT_ASSERT.
+      Native assertion enable/disable settings remain effective.
+
+config EKIT_ASSERT_STD
+    bool "Standard C assert (bare metal / host)"
+
+config EKIT_ASSERT_ZEPHYR
+    bool "Zephyr __ASSERT"
+
+config EKIT_ASSERT_RTT
+    bool "RT-Thread RT_ASSERT"
+
+config EKIT_ASSERT_ELAB
+    bool "eLab assertion handler"
+
+config EKIT_ASSERT_NONE
+    bool "Disabled (expressions are not evaluated)"
+
+endchoice

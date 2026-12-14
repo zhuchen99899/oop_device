@@ -1,0 +1,10 @@
+{
+  "compatible": "nationstech,n32wb03x-pwm",
+  "description": "N32WB03x timer used as an eLab PWM controller",
+  "additionalProperties": false,
+  "properties": {
+    "compatible": { "type": "string", "required": true },
+    "timer": { "type": "cells", "required": true },
+    "status": { "type": "string", "enum": ["okay", "disabled"] }
+  }
+}

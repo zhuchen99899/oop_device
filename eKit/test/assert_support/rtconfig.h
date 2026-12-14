@@ -1,0 +1,1 @@
+#define EKIT_ASSERT_RTT 1

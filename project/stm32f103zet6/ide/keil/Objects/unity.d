@@ -1,0 +1,10 @@
+.\objects\unity.o: ..\..\..\..\elab\3rd\Unity\unity.c
+.\objects\unity.o: ..\..\..\..\elab\3rd\Unity\unity.h
+.\objects\unity.o: ..\..\..\..\elab\3rd\Unity\unity_internals.h
+.\objects\unity.o: ..\..\..\..\elab\3rd\Unity\unity_config.h
+.\objects\unity.o: D:\software\IDE\keil\ARM\ARMCC\Bin\..\include\setjmp.h
+.\objects\unity.o: D:\software\IDE\keil\ARM\ARMCC\Bin\..\include\math.h
+.\objects\unity.o: D:\software\IDE\keil\ARM\ARMCC\Bin\..\include\stddef.h
+.\objects\unity.o: D:\software\IDE\keil\ARM\ARMCC\Bin\..\include\stdint.h
+.\objects\unity.o: D:\software\IDE\keil\ARM\ARMCC\Bin\..\include\limits.h
+.\objects\unity.o: D:\software\IDE\keil\ARM\ARMCC\Bin\..\include\stdio.h

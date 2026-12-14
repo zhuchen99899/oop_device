@@ -1,0 +1,16 @@
+.\objects\led.o: ..\..\..\..\eKit\devices\src\led.c
+.\objects\led.o: ..\..\..\..\eKit\devices\include\led.h
+.\objects\led.o: D:\software\IDE\keil\ARM\ARMCC\Bin\..\include\stdbool.h
+.\objects\led.o: D:\software\IDE\keil\ARM\ARMCC\Bin\..\include\stdint.h
+.\objects\led.o: D:\software\IDE\keil\ARM\ARMCC\Bin\..\include\stddef.h
+.\objects\led.o: ..\..\..\..\eKit\ports\ekit_assert.h
+.\objects\led.o: ..\..\..\..\elab/common/elab_assert.h
+.\objects\led.o: ..\..\..\..\elab/common/elab_std.h
+.\objects\led.o: D:\software\IDE\keil\ARM\ARMCC\Bin\..\include\stdlib.h
+.\objects\led.o: D:\software\IDE\keil\ARM\ARMCC\Bin\..\include\string.h
+.\objects\led.o: ..\..\..\..\elab/common/elab_log.h
+.\objects\led.o: ..\..\..\..\elab/common/elab_common.h
+.\objects\led.o: ..\..\..\..\elab/common/elab_def.h
+.\objects\led.o: D:\software\IDE\keil\ARM\ARMCC\Bin\..\include\stdarg.h
+.\objects\led.o: ..\..\usr\elab_config.h
+.\objects\led.o: ..\..\..\..\elab/common/../os/cmsis_os.h

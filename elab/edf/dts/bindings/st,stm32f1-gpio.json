@@ -1,0 +1,11 @@
+{
+  "compatible": "st,stm32f1-gpio",
+  "description": "Minimal STM32F1 GPIO controller binding for eLab EDF",
+  "additionalProperties": false,
+  "properties": {
+    "compatible": { "type": "string", "required": true },
+    "ngpios": { "type": "cells", "required": true },
+    "sleep-analog-mask": { "type": "cells" },
+    "status": { "type": "string", "enum": ["okay", "disabled"] }
+  }
+}

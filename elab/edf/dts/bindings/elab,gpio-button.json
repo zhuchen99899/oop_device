@@ -1,0 +1,22 @@
+{
+  "compatible": "elab,gpio-button",
+  "description": "An eLab button backed by one GPIO",
+  "additionalProperties": false,
+  "properties": {
+    "compatible": { "type": "string", "required": true },
+    "label": { "type": "string" },
+    "gpio": { "type": "phandle-array", "required": true },
+    "active-low": { "type": "boolean" },
+    "drive": { "type": "string", "enum": ["push-pull", "open-drain"] },
+    "bias": { "type": "string", "enum": ["none", "pull-up", "pull-down"] },
+    "slew-rate": { "type": "string", "enum": ["low", "medium", "high"] },
+    "mode": { "type": "string", "enum": ["poll", "interrupt"] },
+    "code": { "type": "cells", "required": true },
+    "debounce-interval-ms": { "type": "cells", "required": true },
+    "poll-interval-ms": { "type": "cells", "required": true },
+    "long-press-ms": { "type": "cells", "required": true },
+    "double-click-ms": { "type": "cells", "required": true },
+    "wakeup-source": { "type": "boolean" },
+    "status": { "type": "string", "enum": ["okay", "disabled"] }
+  }
+}

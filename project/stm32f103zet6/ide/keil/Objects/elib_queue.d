@@ -1,0 +1,10 @@
+.\objects\elib_queue.o: ..\..\..\..\elab\elib\elib_queue.c
+.\objects\elib_queue.o: ..\..\..\..\elab\elib\elib_queue.h
+.\objects\elib_queue.o: D:\software\IDE\keil\ARM\ARMCC\Bin\..\include\stdint.h
+.\objects\elib_queue.o: D:\software\IDE\keil\ARM\ARMCC\Bin\..\include\stdbool.h
+.\objects\elib_queue.o: ..\..\..\..\elab\elib\../common/elab_def.h
+.\objects\elib_queue.o: ..\..\..\..\elab\elib\../common/elab_std.h
+.\objects\elib_queue.o: D:\software\IDE\keil\ARM\ARMCC\Bin\..\include\stddef.h
+.\objects\elib_queue.o: D:\software\IDE\keil\ARM\ARMCC\Bin\..\include\stdlib.h
+.\objects\elib_queue.o: D:\software\IDE\keil\ARM\ARMCC\Bin\..\include\string.h
+.\objects\elib_queue.o: D:\software\IDE\keil\ARM\ARMCC\Bin\..\include\stdarg.h

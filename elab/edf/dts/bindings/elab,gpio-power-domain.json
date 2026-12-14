@@ -1,0 +1,15 @@
+{
+  "compatible": "elab,gpio-power-domain",
+  "properties": {
+    "compatible": { "type": "string", "required": true },
+    "label": { "type": "string" },
+    "gpio": { "type": "phandle-array", "required": true },
+    "drive": { "type": "string", "enum": ["push-pull", "open-drain"] },
+    "bias": { "type": "string", "enum": ["none", "pull-up", "pull-down"] },
+    "slew-rate": { "type": "string", "enum": ["low", "medium", "high"] },
+    "active-low": { "type": "boolean" },
+    "startup-delay-ms": { "type": "cells" },
+    "status": { "type": "string", "enum": ["okay", "disabled"] }
+  },
+  "additionalProperties": false
+}

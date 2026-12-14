@@ -1,0 +1,15 @@
+.\objects\queue.o: ..\..\..\..\elab\3rd\FreeRTOS\queue.c
+.\objects\queue.o: D:\software\IDE\keil\ARM\ARMCC\Bin\..\include\stdlib.h
+.\objects\queue.o: D:\software\IDE\keil\ARM\ARMCC\Bin\..\include\string.h
+.\objects\queue.o: ..\..\..\..\elab\3rd\FreeRTOS\include/FreeRTOS.h
+.\objects\queue.o: D:\software\IDE\keil\ARM\ARMCC\Bin\..\include\stddef.h
+.\objects\queue.o: D:\software\IDE\keil\ARM\ARMCC\Bin\..\include\stdint.h
+.\objects\queue.o: ..\..\usr\FreeRTOSConfig.h
+.\objects\queue.o: ..\..\..\..\elab\3rd\FreeRTOS\include/projdefs.h
+.\objects\queue.o: ..\..\..\..\elab\3rd\FreeRTOS\include/portable.h
+.\objects\queue.o: ..\..\..\..\elab\3rd\FreeRTOS\include/deprecated_definitions.h
+.\objects\queue.o: ..\..\..\..\elab\3rd\FreeRTOS\portable\RVDS\ARM_CM3\portmacro.h
+.\objects\queue.o: ..\..\..\..\elab\3rd\FreeRTOS\include/mpu_wrappers.h
+.\objects\queue.o: ..\..\..\..\elab\3rd\FreeRTOS\include/task.h
+.\objects\queue.o: ..\..\..\..\elab\3rd\FreeRTOS\include/list.h
+.\objects\queue.o: ..\..\..\..\elab\3rd\FreeRTOS\include/queue.h

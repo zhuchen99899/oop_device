@@ -1,0 +1,13 @@
+{
+  "compatible": "elab,i2c-gpio",
+  "description": "Single-master GPIO I2C with external pull-ups",
+  "additionalProperties": false,
+  "properties": {
+    "compatible": {"type": "string", "required": true},
+    "label": {"type": "string"},
+    "scl-gpios": {"type": "phandle-array", "required": true},
+    "sda-gpios": {"type": "phandle-array", "required": true},
+    "clock-frequency": {"type": "cells", "required": true},
+    "status": {"type": "string", "enum": ["okay", "disabled"]}
+  }
+}

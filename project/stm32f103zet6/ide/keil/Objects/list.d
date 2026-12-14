@@ -1,0 +1,13 @@
+.\objects\list.o: ..\..\..\..\elab\3rd\list\list.c
+.\objects\list.o: ..\..\..\..\elab\3rd\list\list.h
+.\objects\list.o: ..\..\..\..\elab\3rd\list\../../common/elab_std.h
+.\objects\list.o: D:\software\IDE\keil\ARM\ARMCC\Bin\..\include\stdint.h
+.\objects\list.o: D:\software\IDE\keil\ARM\ARMCC\Bin\..\include\stddef.h
+.\objects\list.o: D:\software\IDE\keil\ARM\ARMCC\Bin\..\include\stdlib.h
+.\objects\list.o: D:\software\IDE\keil\ARM\ARMCC\Bin\..\include\string.h
+.\objects\list.o: D:\software\IDE\keil\ARM\ARMCC\Bin\..\include\stdbool.h
+.\objects\list.o: ..\..\..\..\elab\3rd\list\../../common/elab_common.h
+.\objects\list.o: ..\..\..\..\elab\3rd\list\../../common/elab_def.h
+.\objects\list.o: D:\software\IDE\keil\ARM\ARMCC\Bin\..\include\stdarg.h
+.\objects\list.o: ..\..\usr\elab_config.h
+.\objects\list.o: ..\..\..\..\elab\3rd\list\../../common/../os/cmsis_os.h

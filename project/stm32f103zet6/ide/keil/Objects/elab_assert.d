@@ -1,0 +1,16 @@
+.\objects\elab_assert.o: ..\..\..\..\elab\common\elab_assert.c
+.\objects\elab_assert.o: ..\..\..\..\elab\common\elab_def.h
+.\objects\elab_assert.o: ..\..\..\..\elab\common\elab_std.h
+.\objects\elab_assert.o: D:\software\IDE\keil\ARM\ARMCC\Bin\..\include\stdint.h
+.\objects\elab_assert.o: D:\software\IDE\keil\ARM\ARMCC\Bin\..\include\stddef.h
+.\objects\elab_assert.o: D:\software\IDE\keil\ARM\ARMCC\Bin\..\include\stdlib.h
+.\objects\elab_assert.o: D:\software\IDE\keil\ARM\ARMCC\Bin\..\include\string.h
+.\objects\elab_assert.o: D:\software\IDE\keil\ARM\ARMCC\Bin\..\include\stdbool.h
+.\objects\elab_assert.o: D:\software\IDE\keil\ARM\ARMCC\Bin\..\include\stdarg.h
+.\objects\elab_assert.o: ..\..\..\..\elab\common\elab_assert.h
+.\objects\elab_assert.o: ..\..\..\..\elab\common\elab_log.h
+.\objects\elab_assert.o: ..\..\..\..\elab\common\elab_common.h
+.\objects\elab_assert.o: ..\..\usr\elab_config.h
+.\objects\elab_assert.o: ..\..\..\..\elab\common\../os/cmsis_os.h
+.\objects\elab_assert.o: D:\software\IDE\keil\ARM\ARMCC\Bin\..\include\stdio.h
+.\objects\elab_assert.o: D:\software\IDE\keil\ARM\ARMCC\Bin\..\include\inttypes.h

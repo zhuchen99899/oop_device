@@ -1,0 +1,3 @@
+D:\software\Embedded_tools\STM32CubeCLT_1.16.0\CMake\bin\cmake.exe -E rm -f CMakeFiles\unity_example.dir/objects.a
+D:\software\Embedded_tools\qp\qp\qtools\MinGW32\bin\ar.exe qc CMakeFiles\unity_example.dir/objects.a @CMakeFiles\unity_example.dir\objects1.rsp
+D:\software\Embedded_tools\qp\qp\qtools\MinGW32\bin\cc.exe -g -Wl,--whole-archive CMakeFiles\unity_example.dir/objects.a -Wl,--no-whole-archive -o unity_example.exe -Wl,--out-implib,libunity_example.dll.a -Wl,--major-image-version,0,--minor-image-version,0 @CMakeFiles\unity_example.dir\linkLibs.rsp

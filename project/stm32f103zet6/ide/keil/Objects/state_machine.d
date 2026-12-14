@@ -1,0 +1,15 @@
+.\objects\state_machine.o: ..\..\..\..\elab\3rd\state_machine\state_machine.c
+.\objects\state_machine.o: ..\..\..\..\elab\3rd\state_machine\state_machine.h
+.\objects\state_machine.o: ..\..\..\..\elab\elib\../../elab/common/elab_def.h
+.\objects\state_machine.o: ..\..\..\..\elab\elib\../../elab/common/elab_std.h
+.\objects\state_machine.o: D:\software\IDE\keil\ARM\ARMCC\Bin\..\include\stdint.h
+.\objects\state_machine.o: D:\software\IDE\keil\ARM\ARMCC\Bin\..\include\stddef.h
+.\objects\state_machine.o: D:\software\IDE\keil\ARM\ARMCC\Bin\..\include\stdlib.h
+.\objects\state_machine.o: D:\software\IDE\keil\ARM\ARMCC\Bin\..\include\string.h
+.\objects\state_machine.o: D:\software\IDE\keil\ARM\ARMCC\Bin\..\include\stdbool.h
+.\objects\state_machine.o: D:\software\IDE\keil\ARM\ARMCC\Bin\..\include\stdarg.h
+.\objects\state_machine.o: ..\..\..\..\elab\elib\../../elab/common/elab_assert.h
+.\objects\state_machine.o: ..\..\..\..\elab\elib\../../elab/common/elab_log.h
+.\objects\state_machine.o: ..\..\..\..\elab\elib\../../elab/common/elab_common.h
+.\objects\state_machine.o: ..\..\usr\elab_config.h
+.\objects\state_machine.o: ..\..\..\..\elab\elib\../../elab/common/../os/cmsis_os.h

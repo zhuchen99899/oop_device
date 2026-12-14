@@ -1,0 +1,32 @@
+CMakeFiles/Template.dir/D_/work/Bilibili/oop_device/9.ELAB_NANO_Device/elab/3rd/FreeRTOS/portable/MemMang/heap_4.c.obj: \
+ D:\work\Bilibili\oop_device\9.ELAB_NANO_Device\elab\3rd\FreeRTOS\portable\MemMang\heap_4.c \
+ d:\software\embedded_tools\qp\qp\qtools\gnu_arm-none-eabi\arm-none-eabi\include\stdlib.h \
+ d:\software\embedded_tools\qp\qp\qtools\gnu_arm-none-eabi\arm-none-eabi\include\machine\ieeefp.h \
+ d:\software\embedded_tools\qp\qp\qtools\gnu_arm-none-eabi\arm-none-eabi\include\_ansi.h \
+ d:\software\embedded_tools\qp\qp\qtools\gnu_arm-none-eabi\arm-none-eabi\include\newlib.h \
+ d:\software\embedded_tools\qp\qp\qtools\gnu_arm-none-eabi\arm-none-eabi\include\_newlib_version.h \
+ d:\software\embedded_tools\qp\qp\qtools\gnu_arm-none-eabi\arm-none-eabi\include\sys\config.h \
+ d:\software\embedded_tools\qp\qp\qtools\gnu_arm-none-eabi\arm-none-eabi\include\sys\features.h \
+ d:\software\embedded_tools\qp\qp\qtools\gnu_arm-none-eabi\lib\gcc\arm-none-eabi\10.3.1\include\stddef.h \
+ d:\software\embedded_tools\qp\qp\qtools\gnu_arm-none-eabi\arm-none-eabi\include\sys\reent.h \
+ d:\software\embedded_tools\qp\qp\qtools\gnu_arm-none-eabi\arm-none-eabi\include\_ansi.h \
+ d:\software\embedded_tools\qp\qp\qtools\gnu_arm-none-eabi\arm-none-eabi\include\sys\_types.h \
+ d:\software\embedded_tools\qp\qp\qtools\gnu_arm-none-eabi\arm-none-eabi\include\machine\_types.h \
+ d:\software\embedded_tools\qp\qp\qtools\gnu_arm-none-eabi\arm-none-eabi\include\machine\_default_types.h \
+ d:\software\embedded_tools\qp\qp\qtools\gnu_arm-none-eabi\arm-none-eabi\include\sys\lock.h \
+ d:\software\embedded_tools\qp\qp\qtools\gnu_arm-none-eabi\arm-none-eabi\include\sys\cdefs.h \
+ d:\software\embedded_tools\qp\qp\qtools\gnu_arm-none-eabi\arm-none-eabi\include\machine\stdlib.h \
+ d:\software\embedded_tools\qp\qp\qtools\gnu_arm-none-eabi\arm-none-eabi\include\alloca.h \
+ d:\work\bilibili\oop_device\9.elab_nano_device\elab\3rd\freertos\include\freertos.h \
+ d:\software\embedded_tools\qp\qp\qtools\gnu_arm-none-eabi\lib\gcc\arm-none-eabi\10.3.1\include\stdint.h \
+ d:\software\embedded_tools\qp\qp\qtools\gnu_arm-none-eabi\arm-none-eabi\include\stdint.h \
+ d:\software\embedded_tools\qp\qp\qtools\gnu_arm-none-eabi\arm-none-eabi\include\sys\_intsup.h \
+ d:\software\embedded_tools\qp\qp\qtools\gnu_arm-none-eabi\arm-none-eabi\include\sys\_stdint.h \
+ D:\work\Bilibili\oop_device\9.ELAB_NANO_Device\project\stm32f103zet6\usr/FreeRTOSConfig.h \
+ d:\work\bilibili\oop_device\9.elab_nano_device\elab\3rd\freertos\include\projdefs.h \
+ d:\work\bilibili\oop_device\9.elab_nano_device\elab\3rd\freertos\include\portable.h \
+ d:\work\bilibili\oop_device\9.elab_nano_device\elab\3rd\freertos\include\deprecated_definitions.h \
+ D:\work\Bilibili\oop_device\9.ELAB_NANO_Device\elab\3rd\FreeRTOS\portable\GCC\ARM_CM3/portmacro.h \
+ d:\work\bilibili\oop_device\9.elab_nano_device\elab\3rd\freertos\include\mpu_wrappers.h \
+ d:\work\bilibili\oop_device\9.elab_nano_device\elab\3rd\freertos\include\task.h \
+ d:\work\bilibili\oop_device\9.elab_nano_device\elab\3rd\freertos\include\list.h

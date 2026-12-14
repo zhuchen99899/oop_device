@@ -1,0 +1,16 @@
+.\objects\button.o: ..\..\..\..\eKit\devices\src\button.c
+.\objects\button.o: ..\..\..\..\eKit\devices\include\button.h
+.\objects\button.o: D:\software\IDE\keil\ARM\ARMCC\Bin\..\include\stdbool.h
+.\objects\button.o: D:\software\IDE\keil\ARM\ARMCC\Bin\..\include\stdint.h
+.\objects\button.o: D:\software\IDE\keil\ARM\ARMCC\Bin\..\include\stddef.h
+.\objects\button.o: ..\..\..\..\eKit\ports\ekit_assert.h
+.\objects\button.o: ..\..\..\..\elab/common/elab_assert.h
+.\objects\button.o: ..\..\..\..\elab/common/elab_std.h
+.\objects\button.o: D:\software\IDE\keil\ARM\ARMCC\Bin\..\include\stdlib.h
+.\objects\button.o: D:\software\IDE\keil\ARM\ARMCC\Bin\..\include\string.h
+.\objects\button.o: ..\..\..\..\elab/common/elab_log.h
+.\objects\button.o: ..\..\..\..\elab/common/elab_common.h
+.\objects\button.o: ..\..\..\..\elab/common/elab_def.h
+.\objects\button.o: D:\software\IDE\keil\ARM\ARMCC\Bin\..\include\stdarg.h
+.\objects\button.o: ..\..\usr\elab_config.h
+.\objects\button.o: ..\..\..\..\elab/common/../os/cmsis_os.h

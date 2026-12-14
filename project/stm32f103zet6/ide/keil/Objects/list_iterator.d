@@ -1,0 +1,13 @@
+.\objects\list_iterator.o: ..\..\..\..\elab\3rd\list\list_iterator.c
+.\objects\list_iterator.o: ..\..\..\..\elab\3rd\list\list.h
+.\objects\list_iterator.o: ..\..\..\..\elab\3rd\list\../../common/elab_std.h
+.\objects\list_iterator.o: D:\software\IDE\keil\ARM\ARMCC\Bin\..\include\stdint.h
+.\objects\list_iterator.o: D:\software\IDE\keil\ARM\ARMCC\Bin\..\include\stddef.h
+.\objects\list_iterator.o: D:\software\IDE\keil\ARM\ARMCC\Bin\..\include\stdlib.h
+.\objects\list_iterator.o: D:\software\IDE\keil\ARM\ARMCC\Bin\..\include\string.h
+.\objects\list_iterator.o: D:\software\IDE\keil\ARM\ARMCC\Bin\..\include\stdbool.h
+.\objects\list_iterator.o: ..\..\..\..\elab\3rd\list\../../common/elab_common.h
+.\objects\list_iterator.o: ..\..\..\..\elab\3rd\list\../../common/elab_def.h
+.\objects\list_iterator.o: D:\software\IDE\keil\ARM\ARMCC\Bin\..\include\stdarg.h
+.\objects\list_iterator.o: ..\..\usr\elab_config.h
+.\objects\list_iterator.o: ..\..\..\..\elab\3rd\list\../../common/../os/cmsis_os.h

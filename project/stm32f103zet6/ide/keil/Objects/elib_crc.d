@@ -1,0 +1,10 @@
+.\objects\elib_crc.o: ..\..\..\..\elab\elib\elib_crc.c
+.\objects\elib_crc.o: ..\..\..\..\elab\elib\elib_crc.h
+.\objects\elib_crc.o: D:\software\IDE\keil\ARM\ARMCC\Bin\..\include\stdint.h
+.\objects\elib_crc.o: ..\..\..\..\elab\elib\../common/elab_def.h
+.\objects\elib_crc.o: ..\..\..\..\elab\elib\../common/elab_std.h
+.\objects\elib_crc.o: D:\software\IDE\keil\ARM\ARMCC\Bin\..\include\stddef.h
+.\objects\elib_crc.o: D:\software\IDE\keil\ARM\ARMCC\Bin\..\include\stdlib.h
+.\objects\elib_crc.o: D:\software\IDE\keil\ARM\ARMCC\Bin\..\include\string.h
+.\objects\elib_crc.o: D:\software\IDE\keil\ARM\ARMCC\Bin\..\include\stdbool.h
+.\objects\elib_crc.o: D:\software\IDE\keil\ARM\ARMCC\Bin\..\include\stdarg.h

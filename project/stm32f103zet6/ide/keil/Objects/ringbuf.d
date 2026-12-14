@@ -1,0 +1,15 @@
+.\objects\ringbuf.o: ..\..\..\..\elab\3rd\ringbuf\ringbuf.c
+.\objects\ringbuf.o: ..\..\..\..\elab\3rd\ringbuf\ringbuf.h
+.\objects\ringbuf.o: ..\..\..\..\elab\elib\../../elab/common/elab_def.h
+.\objects\ringbuf.o: ..\..\..\..\elab\elib\../../elab/common/elab_std.h
+.\objects\ringbuf.o: D:\software\IDE\keil\ARM\ARMCC\Bin\..\include\stdint.h
+.\objects\ringbuf.o: D:\software\IDE\keil\ARM\ARMCC\Bin\..\include\stddef.h
+.\objects\ringbuf.o: D:\software\IDE\keil\ARM\ARMCC\Bin\..\include\stdlib.h
+.\objects\ringbuf.o: D:\software\IDE\keil\ARM\ARMCC\Bin\..\include\string.h
+.\objects\ringbuf.o: D:\software\IDE\keil\ARM\ARMCC\Bin\..\include\stdbool.h
+.\objects\ringbuf.o: D:\software\IDE\keil\ARM\ARMCC\Bin\..\include\stdarg.h
+.\objects\ringbuf.o: ..\..\..\..\elab\elib\../../elab/common/elab_assert.h
+.\objects\ringbuf.o: ..\..\..\..\elab\elib\../../elab/common/elab_log.h
+.\objects\ringbuf.o: ..\..\..\..\elab\elib\../../elab/common/elab_common.h
+.\objects\ringbuf.o: ..\..\usr\elab_config.h
+.\objects\ringbuf.o: ..\..\..\..\elab\elib\../../elab/common/../os/cmsis_os.h

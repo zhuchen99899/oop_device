@@ -1,0 +1,11 @@
+.\objects\shell_companion.o: ..\..\..\..\elab\3rd\Shell\shell_companion.c
+.\objects\shell_companion.o: ..\..\..\..\elab\3rd\Shell\shell.h
+.\objects\shell_companion.o: D:\software\IDE\keil\ARM\ARMCC\Bin\..\include\stdint.h
+.\objects\shell_companion.o: ..\..\..\..\elab\3rd\Shell\shell_cfg.h
+.\objects\shell_companion.o: ..\..\..\..\elab\3rd\Shell\../../common/elab_def.h
+.\objects\shell_companion.o: ..\..\..\..\elab\3rd\Shell\../../common/elab_std.h
+.\objects\shell_companion.o: D:\software\IDE\keil\ARM\ARMCC\Bin\..\include\stddef.h
+.\objects\shell_companion.o: D:\software\IDE\keil\ARM\ARMCC\Bin\..\include\stdlib.h
+.\objects\shell_companion.o: D:\software\IDE\keil\ARM\ARMCC\Bin\..\include\string.h
+.\objects\shell_companion.o: D:\software\IDE\keil\ARM\ARMCC\Bin\..\include\stdbool.h
+.\objects\shell_companion.o: D:\software\IDE\keil\ARM\ARMCC\Bin\..\include\stdarg.h

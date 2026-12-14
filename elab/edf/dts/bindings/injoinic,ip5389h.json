@@ -1,0 +1,18 @@
+{
+  "compatible": "injoinic,ip5389h",
+  "description": "IP5389H single-byte register interface and bidirectional INT handshake",
+  "additionalProperties": false,
+  "properties": {
+    "compatible": {"type": "string", "required": true},
+    "label": {"type": "string"},
+    "bus": {"type": "phandle", "required": true},
+    "reg": {"type": "cells", "required": true},
+    "int-gpios": {"type": "phandle-array", "required": true},
+    "wakeup-source": {"type": "boolean"},
+    "wakeup-delay-ms": {"type": "cells", "required": true},
+    "transfer-timeout-ms": {"type": "cells", "required": true},
+    "retries": {"type": "cells", "required": true},
+    "init-sequence": {"type": "cells", "required": true},
+    "status": {"type": "string", "enum": ["okay", "disabled"]}
+  }
+}

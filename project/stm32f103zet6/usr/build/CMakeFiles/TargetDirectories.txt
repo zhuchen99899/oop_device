@@ -1,0 +1,9 @@
+D:/work/Bilibili/2.lesson/7.ELAB_NANO_Unity/project/stm32f103zet6/usr/build/CMakeFiles/Template.dir
+D:/work/Bilibili/2.lesson/7.ELAB_NANO_Unity/project/stm32f103zet6/usr/build/CMakeFiles/edit_cache.dir
+D:/work/Bilibili/2.lesson/7.ELAB_NANO_Unity/project/stm32f103zet6/usr/build/CMakeFiles/rebuild_cache.dir
+D:/work/Bilibili/2.lesson/7.ELAB_NANO_Unity/project/stm32f103zet6/usr/build/stm32f1xx_libaray/CMakeFiles/stm32f1xx_libaray.dir
+D:/work/Bilibili/2.lesson/7.ELAB_NANO_Unity/project/stm32f103zet6/usr/build/stm32f1xx_libaray/CMakeFiles/edit_cache.dir
+D:/work/Bilibili/2.lesson/7.ELAB_NANO_Unity/project/stm32f103zet6/usr/build/stm32f1xx_libaray/CMakeFiles/rebuild_cache.dir
+D:/work/Bilibili/2.lesson/7.ELAB_NANO_Unity/project/stm32f103zet6/usr/build/elab_libaray/CMakeFiles/elab_libaray.dir
+D:/work/Bilibili/2.lesson/7.ELAB_NANO_Unity/project/stm32f103zet6/usr/build/elab_libaray/CMakeFiles/edit_cache.dir
+D:/work/Bilibili/2.lesson/7.ELAB_NANO_Unity/project/stm32f103zet6/usr/build/elab_libaray/CMakeFiles/rebuild_cache.dir
